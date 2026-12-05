@@ -1,0 +1,13 @@
+{
+ "checkin": 100,
+ "security": 100,
+ "boarding": 100,
+ "luggage": 67,
+ "table": 100,
+ "order": 67,
+ "overweight": 0,
+ "connection": 100,
+ "delay": 50,
+ "onboard": 50,
+ "customs": 100
+}

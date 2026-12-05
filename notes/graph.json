@@ -1,0 +1,772 @@
+{
+ "roots": {
+  "prae": {
+   "lang": "拉丁语",
+   "meaning": "之前"
+  },
+  "dict": {
+   "lang": "拉丁语",
+   "meaning": "说（dicere）"
+  },
+  "spect": {
+   "lang": "拉丁语",
+   "meaning": "看（specere）"
+  },
+  "aisth": {
+   "lang": "希腊语",
+   "meaning": "感知（aisthanesthai）"
+  },
+  "anima": {
+   "lang": "拉丁语",
+   "meaning": "气息、灵魂"
+  },
+  "sign": {
+   "lang": "拉丁语",
+   "meaning": "记号（signum）"
+  },
+  "fac": {
+   "lang": "拉丁语",
+   "meaning": "做（facere）"
+  },
+  "mitt": {
+   "lang": "拉丁语",
+   "meaning": "送出（mittere）"
+  },
+  "charakt": {
+   "lang": "希腊语",
+   "meaning": "刻印（kharaktēr）"
+  },
+  "litt": {
+   "lang": "拉丁语",
+   "meaning": "字母（littera）"
+  },
+  "gno": {
+   "lang": "拉丁语/希腊语",
+   "meaning": "知道、认出（noscere / gignōskein）"
+  },
+  "ven": {
+   "lang": "拉丁语",
+   "meaning": "来（venire）"
+  },
+  "grat": {
+   "lang": "拉丁语",
+   "meaning": "令人愉悦的、感恩（gratus）"
+  },
+  "vol": {
+   "lang": "拉丁",
+   "meaning": "意愿、想要（velle）"
+  },
+  "par": {
+   "lang": "拉丁",
+   "meaning": "准备、整备（parare）"
+  },
+  "nunt": {
+   "lang": "拉丁语",
+   "meaning": "报信、传话（nuntiare，nuntius 信使）"
+  },
+  "mod": {
+   "lang": "拉丁语",
+   "meaning": "尺度、量（modus）"
+  },
+  "eid": {
+   "lang": "希腊语",
+   "meaning": "看到的样子、影像（eidos / eidolon）"
+  },
+  "teg": {
+   "lang": "拉丁",
+   "meaning": "触碰（tangere）；in-「不」+ teger「被碰过」=完整未受损"
+  },
+  "person": {
+   "lang": "拉丁/伊特鲁里亚",
+   "meaning": "面具（persona，演员戴着发声的面具）"
+  },
+  "mand": {
+   "lang": "拉丁",
+   "meaning": "手里交付、命令（manus 手 + dare 给）"
+  },
+  "leg": {
+   "lang": "拉丁",
+   "meaning": "读、采集（legere）"
+  },
+  "pater": {
+   "lang": "拉丁",
+   "meaning": "父亲（pater）"
+  },
+  "pot": {
+   "lang": "拉丁",
+   "meaning": "喝（potare）"
+  },
+  "extra": {
+   "lang": "拉丁",
+   "meaning": "外面、之外"
+  }
+ },
+ "cognates": [
+  {
+   "word": "dictionary",
+   "roots": [
+    "dict"
+   ],
+   "meaning_zh": "词典：「说出来的词」的汇编"
+  },
+  {
+   "word": "verdict",
+   "roots": [
+    "dict"
+   ],
+   "meaning_zh": "裁决：ver「真」+ dict「说」"
+  },
+  {
+   "word": "contradict",
+   "roots": [
+    "dict"
+   ],
+   "meaning_zh": "反驳：contra「反」+ dict「说」"
+  },
+  {
+   "word": "preview",
+   "roots": [
+    "prae"
+   ],
+   "meaning_zh": "预览：先看"
+  },
+  {
+   "word": "prepare",
+   "roots": [
+    "prae"
+   ],
+   "meaning_zh": "准备：提前安排好"
+  },
+  {
+   "word": "inspect",
+   "roots": [
+    "spect"
+   ],
+   "meaning_zh": "检查：往里看"
+  },
+  {
+   "word": "respect",
+   "roots": [
+    "spect"
+   ],
+   "meaning_zh": "尊重：re「再」+ spect「看」，回头再看一眼"
+  },
+  {
+   "word": "spectator",
+   "roots": [
+    "spect"
+   ],
+   "meaning_zh": "观众：看的人"
+  }
+ ],
+ "word_roots": {
+  "predict": [
+   "prae",
+   "dict"
+  ],
+  "spectacle": [
+   "spect"
+  ]
+ },
+ "scenes": {
+  "predict": {
+   "example": "I predict this is gonna be a disaster.",
+   "zh": "我预感这事要砸。",
+   "scene": "朋友聚会前，有人看着乱成一团的厨房，提前「说出」结局。"
+  },
+  "spectacle": {
+   "example": "What a spectacle!",
+   "zh": "真是壮观的场面！",
+   "scene": "夜空烟花炸开，一群人仰头张嘴看呆了。"
+  },
+  "dictionary": {
+   "example": "Look it up in the dictionary.",
+   "zh": "去查词典。",
+   "scene": "一本厚词典摊开，里面全是被「说出来」的词。"
+  },
+  "verdict": {
+   "example": "The jury has reached a verdict.",
+   "zh": "陪审团已作出裁决。",
+   "scene": "法庭里陪审团代表站起来，说出「真话」。"
+  },
+  "contradict": {
+   "example": "Don't contradict me!",
+   "zh": "别跟我唱反调！",
+   "scene": "两个人面对面，一个说东，一个偏说西。"
+  },
+  "preview": {
+   "example": "Here's a sneak preview.",
+   "zh": "先给你偷偷看一眼。",
+   "scene": "电影正式上映前，观众先看预告片。"
+  },
+  "prepare": {
+   "example": "You'd better prepare yourself.",
+   "zh": "你最好做好心理准备。",
+   "scene": "出门前提前把行李一件件摆好。"
+  },
+  "inspect": {
+   "example": "Let me inspect that.",
+   "zh": "让我检查一下。",
+   "scene": "侦探拿着放大镜往箱子「里面看」。"
+  },
+  "respect": {
+   "example": "I respect that.",
+   "zh": "我尊重你的决定。",
+   "scene": "走过去之后又回头「再看一眼」，带着敬意。"
+  },
+  "spectator": {
+   "example": "Thousands of spectators cheered.",
+   "zh": "成千上万的观众欢呼。",
+   "scene": "体育场看台上坐满了「看的人」。"
+  }
+ },
+ "recommended": {
+  "source": "X @FanPiny 点赞+转发+收藏（2026-12-03 更新）",
+  "topics": [
+   "海外支付卡与订阅 Claude",
+   "设计趋势：现代设计为何不敢冒险",
+   "Gemini Neon vs Claude 模型体验",
+   "Midjourney Niji 8 / Seedream 5.5 角色与时尚图",
+   "Wise 跨境账户 KYC 填名坑",
+   "独立游戏与猫咪解谜（Catomino）",
+   "AI 视频生成（Grok Imagine）",
+   "像素动画：最少帧数做旋转"
+  ],
+  "words": [
+   {
+    "word": "parade",
+    "roots": [
+     "par"
+    ],
+    "meaning_zh": "摆开阵势、准备展示→游行",
+    "example": "Beautiful day in NYC for the 100th Macy's Thanksgiving Day Parade!",
+    "zh": "纽约迎来第100届梅西感恩节大游行，天气真好！",
+    "scene": "队伍整装摆开，一路展示过街。同根：prepare、repair、separate。",
+    "src": "@LisaSu 点赞",
+    "url": "https://x.com/LisaSu/status/2126766074297188403",
+    "image": "https://pbs.twimg.com/media/HYPKd3oWUAADktT?format=jpg&name=medium"
+   },
+   {
+    "word": "announce",
+    "roots": [
+     "nunt"
+    ],
+    "meaning_zh": "向（众人）派信使传话→宣布",
+    "example": "Time to announce the collab apparel!!",
+    "zh": "是时候公布联名服饰啦！！",
+    "scene": "信使跑上高台，扯开嗓子向全城喊话。同根：pronounce、denounce、renounce。",
+    "src": "@yuuki_yuduru 点赞",
+    "url": "https://x.com/yuuki_yuduru/status/2127074563787997449",
+    "image": "https://pbs.twimg.com/media/HYThWSOaoAAIC_N?format=jpg&name=medium"
+   },
+   {
+    "word": "model",
+    "roots": [
+     "mod"
+    ],
+    "meaning_zh": "小尺度、量好的样板→模型→模特",
+    "example": "Shibuya Aesthetic x Fashion Models",
+    "zh": "涩谷美学 × 时装模特",
+    "scene": "工匠按比例缩小的量尺做出样板，大家照着它来。同根：modern、modify、moderate。",
+    "src": "@The_Sycomore 收藏",
+    "url": "https://x.com/The_Sycomore/status/2127418395356532953",
+    "image": "https://pbs.twimg.com/media/HYYaEjQX0AAeM3J?format=jpg&name=medium"
+   },
+   {
+    "word": "idol",
+    "roots": [
+     "eid"
+    ],
+    "meaning_zh": "幻影、看到的影像→被膜拜的偶像→爱豆",
+    "example": "An idol with a very sexy lower body",
+    "zh": "一位下半身线条超性感的偶像",
+    "scene": "神龛里被人仰望的影像，如今站上舞台被万人追。同根：idea、identify（同源说法）、American Idol。",
+    "src": "@jqu0jk 收藏",
+    "url": "https://x.com/jqu0jk/status/2127003987773972750",
+    "image": "https://pbs.twimg.com/media/HYSi2hcaYAAOalq?format=jpg&name=medium"
+   },
+   {
+    "word": "integrity",
+    "roots": [
+     "teg"
+    ],
+    "meaning_zh": "没被碰过、完整无缺→品行完整→正直诚信",
+    "example": "a man of extraordinary wisdom, kindness, and integrity",
+    "zh": "一位拥有非凡智慧、善良和正直的人",
+    "scene": "一块没被碰缺角的完整玉。同根：integer（整数）、integrate（整合）、intact（完好）。",
+    "src": "@tim_cook 点赞",
+    "url": "https://x.com/tim_cook/status/2127909918565126393",
+    "image": "https://pbs.twimg.com/media/HYfavdvbsAAAupw?format=jpg&name=medium"
+   },
+   {
+    "word": "personality",
+    "roots": [
+     "person"
+    ],
+    "meaning_zh": "演员的面具→角色→一个人的个性",
+    "example": "40+ cats with real personalities",
+    "zh": "40多只有真实个性的猫",
+    "scene": "戏台上戴面具说话的演员。同根：person、personal、persona（人设）。",
+    "src": "@IndieGameJoe 收藏",
+    "url": "https://x.com/IndieGameJoe/status/2127512249484931541"
+   },
+   {
+    "word": "demand",
+    "roots": [
+     "mand"
+    ],
+    "meaning_zh": "de-「完全」+ 把事交到手里→命令→强烈要求",
+    "example": "every one has its own voice, temper and strict demands",
+    "zh": "每只猫都有自己的声音、脾气和严格要求",
+    "scene": "把任务硬塞进你手里。同根：command（指挥）、commend（托付→称赞）、mandate（授权）。",
+    "src": "@IndieGameJoe 收藏",
+    "url": "https://x.com/IndieGameJoe/status/2127512249484931541"
+   },
+   {
+    "word": "legend",
+    "roots": [
+     "leg"
+    ],
+    "meaning_zh": "legenda「该被朗读的东西」→圣徒传记→传奇人物",
+    "example": "Top of the class legends of what we do!!!",
+    "zh": "我们这行最顶尖的传奇！",
+    "scene": "修道院里每天朗读的英雄故事。同根：lecture（讲课）、legible（可读的）、college（一起被选出的人）。",
+    "src": "@SamuelLJackson 点赞",
+    "url": "https://x.com/SamuelLJackson/status/2127861336160030813",
+    "image": "https://pbs.twimg.com/media/HYeumzQWsAExsSF?format=jpg&name=medium"
+   },
+   {
+    "word": "pattern",
+    "roots": [
+     "pater"
+    ],
+    "meaning_zh": "patron「父亲般的榜样」→可仿照的样板→图案",
+    "example": "The pattern on a manhole cover I saw on my way home",
+    "zh": "我回家路上看到的井盖上的图案",
+    "scene": "孩子照着父亲的样子学。同根：paternal（父亲的）、patron（赞助人）、patriot（爱国者）。",
+    "src": "@c_poring 点赞",
+    "url": "https://x.com/c_poring/status/2127935000641438019",
+    "image": "https://pbs.twimg.com/media/HYfxmiIbAAAT0gH?format=jpg&name=medium"
+   },
+   {
+    "word": "poison",
+    "roots": [
+     "pot"
+    ],
+    "meaning_zh": "potio「一口喝的东西」→药水→毒药",
+    "example": "he was badly poisoned by hospital syrniki made with palm oil",
+    "zh": "他被医院用棕榈油做的奶酪饼严重毒到了",
+    "scene": "一杯可疑的饮料。同根：potion（魔药）、potable（可饮用的）、symposium（一起喝→研讨会）。",
+    "src": "@zgldz 点赞",
+    "url": "https://x.com/zgldz/status/2127303918258434222"
+   },
+   {
+    "word": "animation",
+    "roots": [
+     "anima"
+    ],
+    "meaning_zh": "anima「气息、灵魂」→赋予生命→动画",
+    "example": "How to create a spinning animation with the fewest frames possible.",
+    "zh": "如何用最少的帧做出旋转动画。",
+    "scene": "静止的画突然\"有了灵魂\"动起来。同根：animal（有气息的生物）、animate（使生动）、unanimous（一条心）。",
+    "src": "@denchan_BSpro 收藏",
+    "url": "https://x.com/denchan_BSpro/status/2128611485291311344"
+   },
+   {
+    "word": "strange",
+    "roots": [
+     "extra"
+    ],
+    "meaning_zh": "extraneus「外面来的」→外人的→陌生的→奇怪的",
+    "example": "It's strange, but pretty cool, isn't it?",
+    "zh": "有点怪，但挺酷的，对吧？",
+    "scene": "门外走来一个陌生人。同根：extra（额外）、extraordinary（超乎寻常）、stranger（陌生人）。",
+    "src": "@denchan_BSpro 收藏",
+    "url": "https://x.com/denchan_BSpro/status/2128611485291311344"
+   }
+  ],
+  "sentences": [
+   {
+    "text": "You'll see.",
+    "zh": "你会看到的／走着瞧。",
+    "scene": "神秘一笑，留个悬念。",
+    "src": "@elonmusk 点赞",
+    "url": "https://x.com/elonmusk/status/2126063829398573212"
+   },
+   {
+    "text": "It's hard to believe this is just for developing a VTuber production kit!!",
+    "zh": "真难相信这只是为了开发一个 VTuber 制作工具包！",
+    "scene": "\"It's hard to believe…\"：惊叹某事超出预期的万能句。",
+    "src": "@lnkiai 转发",
+    "url": "https://x.com/lnkiai/status/2113474878468931875",
+    "image": "https://pbs.twimg.com/media/HVSSMjVbMAAOAGf?format=jpg&name=medium"
+   },
+   {
+    "text": "Hey, eyes up here.",
+    "zh": "嘿，眼睛看这儿（对方盯着别处时的口语提醒）",
+    "scene": "有人视线飘走，你指指自己的脸，轻松提醒",
+    "src": "@Muse 点赞",
+    "url": "https://x.com/Muse/status/2126699149898969362"
+   },
+   {
+    "text": "Time to announce the collab apparel!!",
+    "zh": "是时候公布联名服饰啦！！（官宣新品的口语开场）",
+    "scene": "品牌/博主发新品前的预告句，announce 同款场景",
+    "src": "@yuuki_yuduru 点赞",
+    "url": "https://x.com/yuuki_yuduru/status/2127074563787997449",
+    "image": "https://pbs.twimg.com/media/HYThWSOaoAAIC_N?format=jpg&name=medium"
+   },
+   {
+    "text": "I'm losing my mind",
+    "zh": "我要疯了（被可爱/气到抓狂都能用）",
+    "scene": "看到太可爱的东西捂脸尖叫，美剧里闺蜜聊天常说",
+    "src": "@kimokimokimo00 收藏",
+    "url": "https://x.com/kimokimokimo00/status/2126964398379958499"
+   },
+   {
+    "text": "If it fits, I sits",
+    "zh": "能塞进去，我就坐（猫的口头禅，俏皮梗）",
+    "scene": "猫看到盒子就钻，美剧里形容“见缝就钻”的玩笑",
+    "src": "@IndieGameJoe 点赞/收藏",
+    "url": "https://x.com/IndieGameJoe/status/2127513108004388890"
+   },
+   {
+    "text": "you play at your own pace",
+    "zh": "你按自己的节奏玩",
+    "scene": "客服/教练常说：不赶时间，按你的节奏来",
+    "src": "@IndieGameJoe 点赞/收藏",
+    "url": "https://x.com/IndieGameJoe/status/2127513108004388890"
+   },
+   {
+    "text": "I can't help seeing it as something else.",
+    "zh": "我忍不住把它看成别的东西。",
+    "scene": "控制不住地联想：can't help + doing",
+    "src": "@c_poring 点赞",
+    "url": "https://x.com/c_poring/status/2127935000641438019",
+    "image": "https://pbs.twimg.com/media/HYfxmiIbAAAT0gH?format=jpg&name=medium"
+   },
+   {
+    "text": "Look at this.",
+    "zh": "快看这个。",
+    "scene": "想让朋友看手机或屏幕时的万能开场",
+    "src": "@DBug0o 点赞",
+    "url": "https://x.com/DBug0o/status/2127831254749859995"
+   },
+   {
+    "text": "This one's for you.",
+    "zh": "这个是送给你的（献给你的）。",
+    "scene": "发布新东西、送礼、点歌时的高频口语：this one's for you，用于把成果/礼物献给某人。",
+    "src": "@hark_labs 点赞",
+    "url": "https://x.com/hark_labs/status/2128537697107202323"
+   },
+   {
+    "text": "It's strange, but pretty cool, isn't it?",
+    "zh": "有点怪，但挺酷的，对吧？",
+    "scene": "评价新奇事物的高频口语，句尾 isn't it 求认同。",
+    "src": "@denchan_BSpro 收藏",
+    "url": "https://x.com/denchan_BSpro/status/2128611485291311344"
+   },
+   {
+    "text": "Oh, looks like it's been lifted!!",
+    "zh": "哦，看起来被解除/拿起来了！",
+    "scene": "lift 在口语里可指解除（限制）或拿走；looks like 引出观察判断。",
+    "src": "@sumire_hanamura 收藏",
+    "url": "https://x.com/sumire_hanamura/status/2128364398997872754",
+    "image": "https://pbs.twimg.com/media/HYl4I6sasAAOImt?format=jpg&name=medium"
+   }
+  ],
+  "link": {
+   "This is a piece where I challenged myself to create a cartoonish effect.": [
+    [
+     0,
+     "ðɪ sɪz"
+    ],
+    [
+     9,
+     "kɹiˈeɪ ɾə"
+    ],
+    [
+     11,
+     "kɑɹˈtuːnɪ ʃɪˈfɛkt"
+    ]
+   ],
+   "Also opening commissions for January.": [],
+   "One character, all classes.": [],
+   "Whoever made this literally saved 10 years of my life.": [
+    [
+     6,
+     "jɪɹ zəv"
+    ]
+   ],
+   "I'm noticing the same trend everywhere.": [
+    [
+     4,
+     "trɛn dɛvriwɛr"
+    ]
+   ],
+   "Every year, the Thanksgiving turkey is a new adventure!": [
+    [
+     4,
+     "tɝki jɪz"
+    ],
+    [
+     5,
+     "ɪ zə"
+    ],
+    [
+     7,
+     "nu wədvɛntʃɚ"
+    ]
+   ],
+   "Very grateful for our entire extended AMD family.": [
+    [
+     2,
+     "fɔ raʊɚ"
+    ],
+    [
+     4,
+     "ɪnˈtaɪ rɪkˈstɛndɪd"
+    ],
+    [
+     5,
+     "ɪkˈstɛndɪ deɪ ɛm di"
+    ]
+   ],
+   "A special thank you to all the staff, volunteers and performers.": [
+    [
+     4,
+     "tu wɔl"
+    ],
+    [
+     8,
+     "ˌvɑlənˈtɪr zən"
+    ]
+   ],
+   "Beautiful day in NYC for the 100th Macy's Thanksgiving Day Parade!": [
+    [
+     1,
+     "deɪ jɪn"
+    ],
+    [
+     2,
+     "ɪ nɛn waɪ siː"
+    ]
+   ],
+   "Time to announce the collab apparel!!": [
+    [
+     4,
+     "kəˈlæ bəˈpɛrəl"
+    ]
+   ],
+   "Shibuya Aesthetic x Fashion Models": [
+    [
+     1,
+     "ɛsˈθɛtɪ kɛks"
+    ]
+   ],
+   "An idol with a very sexy lower body": [
+    [
+     0,
+     "ə naɪdəl"
+    ],
+    [
+     2,
+     "wɪ ðə"
+    ]
+   ],
+   "Which one is your favorite?": [
+    [
+     1,
+     "wʌ nɪz"
+    ],
+    [
+     2,
+     "ɪ ʒɚ"
+    ]
+   ],
+   "Your call!": [],
+   "The wait is almost over.": [
+    [
+     1,
+     "weɪ ɾɪz"
+    ],
+    [
+     2,
+     "ɪ zɔlmoʊst"
+    ],
+    [
+     3,
+     "ɔlmoʊs toʊvɚ"
+    ]
+   ],
+   "Look who's hanging out here.": [
+    [
+     2,
+     "hæŋɪ ŋaʊt"
+    ]
+   ],
+   "Hope you all enjoy a wonderful day with your loved ones!": [
+    [
+     1,
+     "ju wɔl"
+    ],
+    [
+     2,
+     "ɔ lɪnˈdʒɔɪ"
+    ],
+    [
+     3,
+     "ɪnˈdʒɔɪ jə"
+    ]
+   ],
+   "You'll see.": [],
+   "It's hard to believe this is just for developing a VTuber production kit!!": [
+    [
+     4,
+     "ðɪ sɪz"
+    ],
+    [
+     8,
+     "dɪˈvɛləpɪ ŋə"
+    ]
+   ],
+   "Hey, eyes up here.": [
+    [
+     1,
+     "aɪ zʌp"
+    ]
+   ],
+   "I'm losing my mind": [],
+   "a man of extraordinary wisdom, kindness, and integrity": [
+    [
+     1,
+     "mæ nəv"
+    ],
+    [
+     2,
+     "ə vɪkˈstrɔrdəˌnɛri"
+    ],
+    [
+     6,
+     "ə nɪnˈtɛɡrəɾi"
+    ]
+   ],
+   "40+ cats with real personalities": [],
+   "every one has its own voice, temper and strict demands": [
+    [
+     2,
+     "hæ zɪts"
+    ],
+    [
+     3,
+     "ɪt soʊn"
+    ],
+    [
+     6,
+     "ˈtɛmpə rən"
+    ]
+   ],
+   "Top of the class legends of what we do!!!": [
+    [
+     0,
+     "tɑ pəv"
+    ],
+    [
+     4,
+     "ˈlɛdʒənd zəv"
+    ]
+   ],
+   "The pattern on a manhole cover I saw on my way home": [
+    [
+     1,
+     "ˈpætɚ nɑn"
+    ],
+    [
+     2,
+     "ɑ nə"
+    ],
+    [
+     5,
+     "ˈkʌvə raɪ"
+    ]
+   ],
+   "he was badly poisoned by hospital syrniki made with palm oil": [
+    [
+     9,
+     "pɑ mɔɪl"
+    ]
+   ],
+   "If it fits, I sits": [
+    [
+     0,
+     "ɪ fɪt"
+    ],
+    [
+     2,
+     "fɪt saɪ"
+    ]
+   ],
+   "you play at your own pace": [
+    [
+     1,
+     "pleɪ jət"
+    ],
+    [
+     2,
+     "ə tʃɚ"
+    ],
+    [
+     3,
+     "jɚ roʊn"
+    ]
+   ],
+   "I can't help seeing it as something else.": [
+    [
+     3,
+     "ˈsiɪ ŋɪt"
+    ],
+    [
+     4,
+     "ɪ ɾəz"
+    ],
+    [
+     6,
+     "ˈsʌmθɪ ŋɛls"
+    ]
+   ],
+   "Look at this.": [
+    [
+     0,
+     "lʊ kət"
+    ]
+   ],
+   "This one's for you.": [],
+   "How to create a spinning animation with the fewest frames possible.": [
+    [
+     2,
+     "kriˈeɪ ɾə"
+    ],
+    [
+     4,
+     "ˈspɪnɪ ŋænəˈmeɪʃən"
+    ]
+   ],
+   "It's strange, but pretty cool, isn't it?": [
+    [
+     4,
+     "ku lɪzənt"
+    ],
+    [
+     5,
+     "ˈɪzən ɾɪt"
+    ]
+   ],
+   "Oh, looks like it's been lifted!!": [
+    [
+     2,
+     "laɪ kɪts"
+    ]
+   ]
+  }
+ }
+}

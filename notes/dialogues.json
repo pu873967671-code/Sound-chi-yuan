@@ -1,0 +1,1933 @@
+{
+ "hubs": {
+  "airport": {
+   "label": "机场",
+   "en": "Airport"
+  },
+  "restaurant": {
+   "label": "餐厅",
+   "en": "Restaurant"
+  },
+  "cafe": {
+   "label": "咖啡店",
+   "en": "Café"
+  },
+  "hotel": {
+   "label": "酒店",
+   "en": "Hotel"
+  },
+  "taxi": {
+   "label": "打车",
+   "en": "Taxi"
+  },
+  "shop": {
+   "label": "购物",
+   "en": "Shopping"
+  },
+  "street": {
+   "label": "问路",
+   "en": "Directions"
+  },
+  "health": {
+   "label": "看病",
+   "en": "Pharmacy"
+  },
+  "family": {
+   "label": "带娃",
+   "en": "Family"
+  }
+ },
+ "dialogues": [
+  {
+   "id": "checkin",
+   "hub": "airport",
+   "label": "值机",
+   "phrase": "I'd like to check in.",
+   "zh": "我要办值机。",
+   "pic": "a traveler with a suitcase handing a passport to a smiling airline agent at an airport check-in counter, departure board behind",
+   "lines": [
+    [
+     "Agent",
+     "Hi, where are you flying today?",
+     "你好，今天飞哪里？"
+    ],
+    [
+     "You",
+     "Hi, I'd like to check in. I'm flying to New York.",
+     "你好，我要办值机，去纽约。"
+    ],
+    [
+     "Agent",
+     "Can I see your passport, please?",
+     "请出示护照。"
+    ],
+    [
+     "You",
+     "Sure. Could I get a window seat?",
+     "好的。能给我靠窗的座位吗？"
+    ],
+    [
+     "Agent",
+     "No problem. Any bags to check?",
+     "没问题。有要托运的行李吗？"
+    ],
+    [
+     "You",
+     "Just this one.",
+     "就这一件。"
+    ]
+   ]
+  },
+  {
+   "id": "overweight",
+   "hub": "airport",
+   "label": "托运超重",
+   "phrase": "Let me move a few things to my carry-on.",
+   "zh": "我挪几样到随身行李里。",
+   "pic": "airport check-in counter, a traveler's suitcase on the scale showing a red overweight number, the traveler opening the suitcase to move clothes into a backpack, agent smiling",
+   "lines": [
+    [
+     "Agent",
+     "Your bag's a little over the limit. It's twenty-six kilos.",
+     "你的箱子有点超重，26 公斤。"
+    ],
+    [
+     "You",
+     "Oh, how much is the overweight fee?",
+     "噢，超重费多少钱？"
+    ],
+    [
+     "Agent",
+     "It's seventy-five dollars, or you can take some stuff out.",
+     "75 美元，或者你拿点东西出来。"
+    ],
+    [
+     "You",
+     "Okay, let me move a few things to my carry-on.",
+     "好，我挪几样到随身行李里。"
+    ],
+    [
+     "Agent",
+     "Perfect. That works.",
+     "好的，这样可以。"
+    ]
+   ]
+  },
+  {
+   "id": "security",
+   "hub": "airport",
+   "label": "安检",
+   "phrase": "Do I need to take this out?",
+   "zh": "这个要拿出来吗？",
+   "pic": "airport security checkpoint, a traveler putting a laptop into a grey tray on the x-ray conveyor while an officer points",
+   "lines": [
+    [
+     "Officer",
+     "Laptops and liquids out of your bag, please.",
+     "笔记本电脑和液体从包里拿出来。"
+    ],
+    [
+     "You",
+     "Do I need to take this out too?",
+     "这个也要拿出来吗？"
+    ],
+    [
+     "Officer",
+     "Yes, and your shoes off.",
+     "要，鞋也脱掉。"
+    ],
+    [
+     "You",
+     "Okay. Should I put my jacket in the tray?",
+     "好的。外套放托盘里吗？"
+    ],
+    [
+     "Officer",
+     "Yep. Step through, please.",
+     "对。请走过来。"
+    ]
+   ]
+  },
+  {
+   "id": "connection",
+   "hub": "airport",
+   "label": "转机",
+   "phrase": "I have a connecting flight.",
+   "zh": "我要转机。",
+   "pic": "busy airport terminal corridor, a traveler with a backpack asking an airport staff member in a vest who points toward a gate sign and an airport train",
+   "lines": [
+    [
+     "You",
+     "Excuse me, I have a connecting flight to Chicago. Where's gate B12?",
+     "打扰一下，我要转机去芝加哥，B12 登机口在哪？"
+    ],
+    [
+     "Staff",
+     "Take the train to Terminal B, then follow the signs.",
+     "坐小火车到 B 航站楼，然后跟着指示牌走。"
+    ],
+    [
+     "You",
+     "How long does it take to get there?",
+     "过去要多久？"
+    ],
+    [
+     "Staff",
+     "About ten minutes. You've got plenty of time.",
+     "大概十分钟，时间很充裕。"
+    ]
+   ]
+  },
+  {
+   "id": "delay",
+   "hub": "airport",
+   "label": "航班取消改签",
+   "phrase": "Can you put me on the next flight?",
+   "zh": "能帮我改到下一班吗？",
+   "pic": "airport gate desk, departure board showing CANCELED in red, rain on the big window, a traveler talking to a sympathetic gate agent typing on a computer",
+   "lines": [
+    [
+     "Agent",
+     "Sorry, your flight's been canceled because of the weather.",
+     "抱歉，因为天气，你的航班取消了。"
+    ],
+    [
+     "You",
+     "Oh no. Can you put me on the next flight?",
+     "哎呀。能帮我改到下一班吗？"
+    ],
+    [
+     "Agent",
+     "There's one at six-forty tonight. Does that work?",
+     "今晚 6 点 40 有一班，可以吗？"
+    ],
+    [
+     "You",
+     "That works. Will my bag be transferred?",
+     "可以。我的行李会转过去吗？"
+    ],
+    [
+     "Agent",
+     "Yes, it'll go straight through.",
+     "会的，直接转过去。"
+    ]
+   ]
+  },
+  {
+   "id": "boarding",
+   "hub": "airport",
+   "label": "登机",
+   "phrase": "Is this the line for boarding?",
+   "zh": "这是登机的队吗？",
+   "pic": "airport boarding gate, passengers lining up holding boarding passes, gate agent scanning a pass, plane visible through big window",
+   "lines": [
+    [
+     "You",
+     "Excuse me, is this the line for boarding?",
+     "请问这是登机的队吗？"
+    ],
+    [
+     "Agent",
+     "Yes. What group are you in?",
+     "是的，你是第几组？"
+    ],
+    [
+     "You",
+     "Group three.",
+     "第三组。"
+    ],
+    [
+     "Agent",
+     "We're boarding groups one and two now. You're next.",
+     "现在登一、二组，下一组就是你。"
+    ],
+    [
+     "You",
+     "Great, thanks.",
+     "好的，谢谢。"
+    ]
+   ]
+  },
+  {
+   "id": "onboard",
+   "hub": "airport",
+   "label": "飞机上",
+   "phrase": "Chicken, please.",
+   "zh": "鸡肉，谢谢。",
+   "pic": "inside an airplane cabin, a flight attendant with a meal cart offering two meal trays to a smiling passenger in an aisle seat, an empty seat nearby by the window",
+   "lines": [
+    [
+     "Attendant",
+     "Would you like chicken or pasta?",
+     "要鸡肉还是意面？"
+    ],
+    [
+     "You",
+     "Chicken, please. And could I get some water?",
+     "鸡肉，谢谢。能给我点水吗？"
+    ],
+    [
+     "Attendant",
+     "Sure. Here you go.",
+     "好的，给你。"
+    ],
+    [
+     "You",
+     "Thanks. Is it okay if I switch to that empty seat?",
+     "谢谢。我能换到那个空位吗？"
+    ],
+    [
+     "Attendant",
+     "Go ahead, nobody's sitting there.",
+     "去吧，那里没人坐。"
+    ]
+   ]
+  },
+  {
+   "id": "customs",
+   "hub": "airport",
+   "label": "入境",
+   "phrase": "I'm here on vacation.",
+   "zh": "我来度假。",
+   "pic": "airport immigration booth, a traveler handing a passport to a friendly officer behind glass, queue lines and arrival signs in the background",
+   "lines": [
+    [
+     "Officer",
+     "What's the purpose of your visit?",
+     "你来的目的是什么？"
+    ],
+    [
+     "You",
+     "I'm here on vacation.",
+     "我来度假。"
+    ],
+    [
+     "Officer",
+     "How long are you staying?",
+     "待多久？"
+    ],
+    [
+     "You",
+     "About two weeks. I'm staying at a hotel in Manhattan.",
+     "大概两周，住在曼哈顿的一家酒店。"
+    ],
+    [
+     "Officer",
+     "Okay. Enjoy your trip.",
+     "好的，玩得开心。"
+    ]
+   ]
+  },
+  {
+   "id": "luggage",
+   "hub": "airport",
+   "label": "行李丢了",
+   "phrase": "My bag didn't come out.",
+   "zh": "我的行李没出来。",
+   "pic": "an empty airport baggage carousel, a worried traveler talking to a staff member at the lost luggage desk",
+   "lines": [
+    [
+     "You",
+     "Hi, my bag didn't come out.",
+     "你好，我的行李没出来。"
+    ],
+    [
+     "Staff",
+     "Sorry about that. Do you have your baggage tag?",
+     "抱歉。有行李条吗？"
+    ],
+    [
+     "You",
+     "Here it is. It's a black suitcase.",
+     "在这。是个黑色行李箱。"
+    ],
+    [
+     "Staff",
+     "We'll track it down and deliver it to your hotel.",
+     "我们会找到，送到你酒店。"
+    ],
+    [
+     "You",
+     "How long will that take?",
+     "要多久？"
+    ]
+   ]
+  },
+  {
+   "id": "table",
+   "hub": "restaurant",
+   "label": "等位",
+   "phrase": "Table for two, please.",
+   "zh": "两位，谢谢。",
+   "pic": "restaurant entrance, a host with menus greeting a couple, cozy dining room behind",
+   "lines": [
+    [
+     "Host",
+     "Hi! How many?",
+     "你好！几位？"
+    ],
+    [
+     "You",
+     "Table for two, please.",
+     "两位，谢谢。"
+    ],
+    [
+     "Host",
+     "It'll be about a fifteen-minute wait. Is that okay?",
+     "大概要等十五分钟，可以吗？"
+    ],
+    [
+     "You",
+     "That's fine. Can we sit outside?",
+     "可以。能坐外面吗？"
+    ],
+    [
+     "Host",
+     "Sure, I'll put you down for the patio.",
+     "好，给你们记露台。"
+    ]
+   ]
+  },
+  {
+   "id": "order",
+   "hub": "restaurant",
+   "label": "点菜",
+   "phrase": "Can I get the burger?",
+   "zh": "我要个汉堡。",
+   "pic": "a waiter with a notepad taking an order from a diner holding a menu at a restaurant table",
+   "lines": [
+    [
+     "Server",
+     "Are you ready to order?",
+     "可以点了吗？"
+    ],
+    [
+     "You",
+     "Yes. Can I get the burger, medium?",
+     "可以。我要汉堡，五分熟。"
+    ],
+    [
+     "Server",
+     "Sure. Fries or salad on the side?",
+     "好。配薯条还是沙拉？"
+    ],
+    [
+     "You",
+     "Fries, please. And a Coke.",
+     "薯条，再来杯可乐。"
+    ],
+    [
+     "Server",
+     "Got it. Anything else?",
+     "好的。还要别的吗？"
+    ],
+    [
+     "You",
+     "That's it, thanks.",
+     "就这些，谢谢。"
+    ]
+   ]
+  },
+  {
+   "id": "bill",
+   "hub": "restaurant",
+   "label": "买单",
+   "phrase": "Can we get the check?",
+   "zh": "能买单吗？",
+   "pic": "a diner raising a hand at a restaurant table, server bringing a small check folder and card machine",
+   "lines": [
+    [
+     "You",
+     "Excuse me, can we get the check?",
+     "你好，能买单吗？"
+    ],
+    [
+     "Server",
+     "Sure. Together or separate?",
+     "好。一起还是分开？"
+    ],
+    [
+     "You",
+     "Separate, please. Can I pay by card?",
+     "分开。能刷卡吗？"
+    ],
+    [
+     "Server",
+     "Of course. Would you like a receipt?",
+     "当然。要收据吗？"
+    ],
+    [
+     "You",
+     "Yes, please.",
+     "要，谢谢。"
+    ]
+   ]
+  },
+  {
+   "id": "coffee",
+   "hub": "cafe",
+   "label": "点咖啡",
+   "phrase": "Can I get a latte?",
+   "zh": "我要一杯拿铁。",
+   "pic": "coffee shop counter, a barista at the espresso machine smiling at a customer ordering, pastries in glass case",
+   "lines": [
+    [
+     "Barista",
+     "Hi, what can I get for you?",
+     "你好，要点什么？"
+    ],
+    [
+     "You",
+     "Can I get a medium latte?",
+     "我要一杯中杯拿铁。"
+    ],
+    [
+     "Barista",
+     "Hot or iced?",
+     "热的还是冰的？"
+    ],
+    [
+     "You",
+     "Iced, with oat milk.",
+     "冰的，换燕麦奶。"
+    ],
+    [
+     "Barista",
+     "For here or to go?",
+     "在这喝还是带走？"
+    ],
+    [
+     "You",
+     "To go, please.",
+     "带走。"
+    ]
+   ]
+  },
+  {
+   "id": "hotel-in",
+   "hub": "hotel",
+   "label": "入住",
+   "phrase": "I'd like to check in. I have a reservation.",
+   "zh": "我要入住，有预订。",
+   "pic": "hotel lobby front desk, receptionist handing a key card to a guest with a rolling suitcase",
+   "lines": [
+    [
+     "Clerk",
+     "Welcome! Checking in?",
+     "欢迎！办入住吗？"
+    ],
+    [
+     "You",
+     "Yes, I'd like to check in. I have a reservation under Feng.",
+     "是的，我要入住，预订名字是 Feng。"
+    ],
+    [
+     "Clerk",
+     "Got it. Two nights, right?",
+     "好的，两晚对吧？"
+    ],
+    [
+     "You",
+     "Right. What time is checkout?",
+     "对。几点退房？"
+    ],
+    [
+     "Clerk",
+     "Eleven. Here's your key card. Breakfast is on the second floor.",
+     "十一点。这是房卡，早餐在二楼。"
+    ]
+   ]
+  },
+  {
+   "id": "hotel-fix",
+   "hub": "hotel",
+   "label": "房间有问题",
+   "phrase": "The AC isn't working.",
+   "zh": "空调坏了。",
+   "pic": "a hotel guest on the room phone pointing at a wall air conditioner, slightly frustrated, hotel bed behind",
+   "lines": [
+    [
+     "Front desk",
+     "Front desk, how can I help?",
+     "前台，有什么可以帮您？"
+    ],
+    [
+     "You",
+     "Hi, the AC in my room isn't working.",
+     "你好，我房间空调坏了。"
+    ],
+    [
+     "Front desk",
+     "Sorry about that. What's your room number?",
+     "抱歉。房间号是多少？"
+    ],
+    [
+     "You",
+     "It's 512. Could you send someone up?",
+     "512。能派人上来吗？"
+    ],
+    [
+     "Front desk",
+     "Someone will be right up.",
+     "马上有人上去。"
+    ]
+   ]
+  },
+  {
+   "id": "ride",
+   "hub": "taxi",
+   "label": "上车说地址",
+   "phrase": "Can you take me to this address?",
+   "zh": "能送我到这个地址吗？",
+   "pic": "a passenger in the back of a yellow taxi showing a phone map to the driver, city street outside",
+   "lines": [
+    [
+     "Driver",
+     "Where to?",
+     "去哪？"
+    ],
+    [
+     "You",
+     "Can you take me to this address?",
+     "能送我到这个地址吗？"
+    ],
+    [
+     "Driver",
+     "Sure. About twenty minutes with traffic.",
+     "好，堵车大概二十分钟。"
+    ],
+    [
+     "You",
+     "Can you drop me off at the main entrance?",
+     "能在正门放我下吗？"
+    ],
+    [
+     "Driver",
+     "No problem.",
+     "没问题。"
+    ]
+   ]
+  },
+  {
+   "id": "checkout",
+   "hub": "shop",
+   "label": "结账",
+   "phrase": "Do you need a bag?",
+   "zh": "要袋子吗？",
+   "pic": "supermarket checkout lane, cashier scanning groceries, customer tapping a card on the payment terminal",
+   "lines": [
+    [
+     "Cashier",
+     "Hi, did you find everything okay?",
+     "你好，东西都找到了吗？"
+    ],
+    [
+     "You",
+     "Yes, thanks.",
+     "找到了，谢谢。"
+    ],
+    [
+     "Cashier",
+     "Do you need a bag?",
+     "要袋子吗？"
+    ],
+    [
+     "You",
+     "No, I'm good. Can I pay with Apple Pay?",
+     "不用。能用 Apple Pay 吗？"
+    ],
+    [
+     "Cashier",
+     "Sure, just tap here. Want your receipt?",
+     "可以，这里碰一下。要小票吗？"
+    ],
+    [
+     "You",
+     "No, thanks.",
+     "不用，谢谢。"
+    ]
+   ]
+  },
+  {
+   "id": "return",
+   "hub": "shop",
+   "label": "退货",
+   "phrase": "I'd like to return this.",
+   "zh": "我想退这个。",
+   "pic": "clothing store customer service counter, customer placing a folded shirt and a receipt on the counter, clerk nodding",
+   "lines": [
+    [
+     "You",
+     "Hi, I'd like to return this.",
+     "你好，我想退这个。"
+    ],
+    [
+     "Clerk",
+     "Sure. Is something wrong with it?",
+     "好。有什么问题吗？"
+    ],
+    [
+     "You",
+     "It's too small. Can I exchange it for a large?",
+     "太小了。能换大号吗？"
+    ],
+    [
+     "Clerk",
+     "Of course. Do you have the receipt?",
+     "可以。有小票吗？"
+    ],
+    [
+     "You",
+     "Yep, here.",
+     "有，给。"
+    ]
+   ]
+  },
+  {
+   "id": "fitting",
+   "hub": "shop",
+   "label": "试衣服",
+   "phrase": "Do you have this in a medium?",
+   "zh": "这件有中号吗？",
+   "pic": "clothing store, a shopper holding up a jacket asking a sales assistant, fitting rooms in background",
+   "lines": [
+    [
+     "You",
+     "Excuse me, do you have this in a medium?",
+     "请问这件有中号吗？"
+    ],
+    [
+     "Clerk",
+     "Let me check. Yes, here you go.",
+     "我看看。有，给你。"
+    ],
+    [
+     "You",
+     "Can I try it on?",
+     "能试一下吗？"
+    ],
+    [
+     "Clerk",
+     "Sure, the fitting rooms are over there.",
+     "可以，试衣间在那边。"
+    ]
+   ]
+  },
+  {
+   "id": "way",
+   "hub": "street",
+   "label": "问路",
+   "phrase": "How do I get to the subway?",
+   "zh": "地铁站怎么走？",
+   "pic": "city sidewalk, a tourist with a phone asking a friendly local who is pointing down the street toward a subway entrance sign",
+   "lines": [
+    [
+     "You",
+     "Excuse me, how do I get to the subway?",
+     "请问地铁站怎么走？"
+    ],
+    [
+     "Local",
+     "Go straight two blocks, then turn left.",
+     "直走两个路口，然后左转。"
+    ],
+    [
+     "You",
+     "Is it far?",
+     "远吗？"
+    ],
+    [
+     "Local",
+     "No, it's like a five-minute walk.",
+     "不远，走路五分钟吧。"
+    ],
+    [
+     "You",
+     "Thanks so much!",
+     "太谢谢了！"
+    ]
+   ]
+  },
+  {
+   "id": "pharmacy",
+   "hub": "health",
+   "label": "药店买药",
+   "phrase": "Do you have something for a headache?",
+   "zh": "有治头疼的药吗？",
+   "pic": "pharmacy counter, a customer holding their head describing symptoms to a pharmacist in a white coat, medicine shelves behind",
+   "lines": [
+    [
+     "Pharmacist",
+     "Hi, how can I help?",
+     "你好，需要什么？"
+    ],
+    [
+     "You",
+     "Do you have something for a headache?",
+     "有治头疼的药吗？"
+    ],
+    [
+     "Pharmacist",
+     "Sure, this one works well. Any allergies?",
+     "有，这个效果不错。有过敏吗？"
+    ],
+    [
+     "You",
+     "No. How often should I take it?",
+     "没有。多久吃一次？"
+    ],
+    [
+     "Pharmacist",
+     "Two pills every six hours.",
+     "每六小时两片。"
+    ]
+   ]
+  },
+  {
+   "id": "how-old",
+   "hub": "family",
+   "label": "公园带娃",
+   "phrase": "He just turned one.",
+   "zh": "他刚满一岁。",
+   "pic": "A young Asian dad holding his one-year-old son at a sunny playground, chatting with a friendly American mom whose toddler plays in the sandbox.",
+   "lines": [
+    [
+     "Parent",
+     "Hi! Your little guy is so cute. How old is he?",
+     "嗨！你家小家伙好可爱。他多大啦？"
+    ],
+    [
+     "You",
+     "Thanks! He just turned one. How about yours?",
+     "谢谢！他刚满一岁。你家的呢？"
+    ],
+    [
+     "Parent",
+     "She's almost two. They grow up so fast, huh?",
+     "她快两岁了。孩子长得真快，是吧？"
+    ],
+    [
+     "You",
+     "Tell me about it. Feels like he was a newborn yesterday.",
+     "可不是嘛。感觉他昨天还是个新生儿。"
+    ],
+    [
+     "Parent",
+     "Ha, right? Well, see you around!",
+     "哈，对吧？那回头见啦！"
+    ]
+   ]
+  }
+ ],
+ "related": [
+  [
+   "checkin",
+   "hotel-in",
+   "都说 I'd like to check in."
+  ],
+  [
+   "order",
+   "coffee",
+   "都用 Can I get …? 点东西"
+  ],
+  [
+   "bill",
+   "checkout",
+   "都在付钱：card / receipt"
+  ],
+  [
+   "return",
+   "fitting",
+   "同一件衣服：换尺码 a medium / a large"
+  ],
+  [
+   "ride",
+   "way",
+   "都在问怎么去一个地方"
+  ],
+  [
+   "checkin",
+   "boarding",
+   "值机后去登机：seat / boarding pass"
+  ],
+  [
+   "security",
+   "boarding",
+   "安检完就到登机口"
+  ],
+  [
+   "luggage",
+   "hotel-in",
+   "行李会送到酒店"
+  ],
+  [
+   "hotel-fix",
+   "pharmacy",
+   "都在说哪里不舒服/坏了：… isn't working / a headache"
+  ],
+  [
+   "table",
+   "order",
+   "坐下以后就点菜"
+  ],
+  [
+   "overweight",
+   "luggage",
+   "都在说行李：bag / carry-on"
+  ],
+  [
+   "onboard",
+   "order",
+   "都用 Could I get …? 要东西"
+  ],
+  [
+   "customs",
+   "hotel-in",
+   "都要说住哪：I'm staying at …"
+  ],
+  [
+   "delay",
+   "boarding",
+   "都在登机口跟地勤打交道"
+  ],
+  [
+   "connection",
+   "way",
+   "都在问路：Where's …? / follow the signs"
+  ]
+ ],
+ "wrong": {
+  "checkin:1": [
+   [
+    "Hi, I want to do the check-in to New York.",
+    "中式说法：直接说 I'd like to check in"
+   ],
+   [
+    "Hi, I'd like to check out. I'm flying to New York.",
+    "check out 是退房/结账，不是值机"
+   ]
+  ],
+  "checkin:3": [
+   [
+    "Sure. Give me a window.",
+    "太生硬，像命令；用 Could I get …?"
+   ],
+   [
+    "Sure. Could I get a window sit?",
+    "sit 是动词“坐”，座位是 seat"
+   ]
+  ],
+  "checkin:5": [
+   [
+    "Only this one bag luggage.",
+    "luggage 不可数，说 Just this one 就行"
+   ],
+   [
+    "No, just this one.",
+    "对方问有没有，这里不用先说 No"
+   ]
+  ],
+  "security:1": [
+   [
+    "Do I need to take out this too?",
+    "代词要放中间：take this out"
+   ],
+   [
+    "Do I need to put this in too?",
+    "意思反了，是拿出来 take out"
+   ]
+  ],
+  "security:3": [
+   [
+    "Okay. Can I wear my jacket in the tray?",
+    "wear 是穿着；放进去用 put"
+   ],
+   [
+    "Okay. Should I put on my jacket in the tray?",
+    "put on 是穿上，不是放进"
+   ]
+  ],
+  "boarding:0": [
+   [
+    "Excuse me, is this the line for borrowing?",
+    "borrowing 是借东西，登机是 boarding"
+   ],
+   [
+    "Hello, here boarding?",
+    "太省略，礼貌问法 Is this the line for …?"
+   ]
+  ],
+  "boarding:2": [
+   [
+    "I'm the third group.",
+    "美国人说 Group three"
+   ],
+   [
+    "Gate three.",
+    "问的是组别，不是登机口"
+   ]
+  ],
+  "boarding:4": [
+   [
+    "Great, sorry.",
+    "这里该道谢，不是道歉"
+   ],
+   [
+    "Okay, you're welcome.",
+    "you're welcome 是回应别人的谢谢"
+   ]
+  ],
+  "luggage:0": [
+   [
+    "Hi, my bag didn't go out.",
+    "行李“出来”是 come out"
+   ],
+   [
+    "Hi, I lost my baggage tag.",
+    "你丢的是行李，不是行李条"
+   ]
+  ],
+  "luggage:2": [
+   [
+    "Here you are. It's a suitcase black.",
+    "形容词放前面：a black suitcase"
+   ],
+   [
+    "Here it is. It's a black backpack.",
+    "说错了，是行李箱 suitcase"
+   ]
+  ],
+  "luggage:4": [
+   [
+    "How long time will that take?",
+    "How long 就够了，不加 time"
+   ],
+   [
+    "How much will that take?",
+    "问时间用 How long"
+   ]
+  ],
+  "table:1": [
+   [
+    "We are two people, please.",
+    "餐厅地道说法：Table for two"
+   ],
+   [
+    "Two tables, please.",
+    "这是要两张桌子"
+   ]
+  ],
+  "table:3": [
+   [
+    "That's fine. Can we sit outdoor?",
+    "副词是 outside / outdoors"
+   ],
+   [
+    "No problem. Can we sit inside the kitchen?",
+    "意思不对，想坐外面"
+   ]
+  ],
+  "order:1": [
+   [
+    "Yes. I want a burger, half cooked.",
+    "牛肉熟度说 medium"
+   ],
+   [
+    "Yes. Can I get the burger, middle?",
+    "熟度用 medium，不是 middle"
+   ]
+  ],
+  "order:3": [
+   [
+    "French fries, please. And a cola drink.",
+    "fries 就够了，点可乐说 a Coke"
+   ],
+   [
+    "Salad, please. And a Coke.",
+    "你想要的是薯条"
+   ]
+  ],
+  "order:5": [
+   [
+    "That's all for you, thanks.",
+    "for you 多余：That's it, thanks"
+   ],
+   [
+    "Yes, that's it.",
+    "对方问还要别的吗，这里不说 Yes"
+   ]
+  ],
+  "bill:0": [
+   [
+    "Excuse me, buy the bill!",
+    "“买单”不能直译，说 can we get the check?"
+   ],
+   [
+    "Excuse me, can we check in?",
+    "check in 是值机/入住"
+   ]
+  ],
+  "bill:2": [
+   [
+    "Separately, please. Can I pay with credit?",
+    "说 pay by card"
+   ],
+   [
+    "Together, please. Can I pay by card?",
+    "你们想分开付"
+   ]
+  ],
+  "bill:4": [
+   [
+    "Yes, please give me a receive.",
+    "receive 是动词，收据是 receipt"
+   ],
+   [
+    "No, I'm good.",
+    "你是要收据的"
+   ]
+  ],
+  "coffee:1": [
+   [
+    "Give me one latte middle cup.",
+    "中杯是 a medium latte，用 Can I get …"
+   ],
+   [
+    "Can I get a medium latter?",
+    "latter 是“后者”，拿铁是 latte"
+   ]
+  ],
+  "coffee:3": [
+   [
+    "Ice, with oat milk.",
+    "冰的是 iced，不是 ice"
+   ],
+   [
+    "Hot, with oat milk.",
+    "你想要冰的"
+   ]
+  ],
+  "coffee:5": [
+   [
+    "Take away, please.",
+    "美式说 to go（take away 是英式）"
+   ],
+   [
+    "For here, please.",
+    "你想带走"
+   ]
+  ],
+  "hotel-in:1": [
+   [
+    "Yes, I'd like to check in. I have a reserve under Feng.",
+    "名词是 reservation"
+   ],
+   [
+    "Yes, I'd like to check out. I have a reservation under Feng.",
+    "刚到是 check in"
+   ]
+  ],
+  "hotel-in:3": [
+   [
+    "Right. When should I leave the room?",
+    "太绕，酒店说 What time is checkout?"
+   ],
+   [
+    "Right. What time is check-in?",
+    "你已经入住了，问的是退房"
+   ]
+  ],
+  "hotel-fix:1": [
+   [
+    "Hi, the AC in my room is broken down.",
+    "房间设备说 isn't working"
+   ],
+   [
+    "Hi, the TV in my room isn't working.",
+    "坏的是空调 AC"
+   ]
+  ],
+  "hotel-fix:3": [
+   [
+    "It's 512. Could you send someone down?",
+    "你在楼上房间，派人上来是 up"
+   ],
+   [
+    "It's 512. Can you come someone up?",
+    "句子不通：Could you send someone up?"
+   ]
+  ],
+  "ride:1": [
+   [
+    "Can you bring me to this address?",
+    "打车说 take me to"
+   ],
+   [
+    "Can you take this address?",
+    "少了 me to"
+   ]
+  ],
+  "ride:3": [
+   [
+    "Can you put me down at the main entrance?",
+    "下车说 drop me off"
+   ],
+   [
+    "Can you pick me up at the main entrance?",
+    "pick up 是接人，下车是 drop off"
+   ]
+  ],
+  "checkout:1": [
+   [
+    "Yes, I found all.",
+    "太生硬，回 Yes, thanks 就好"
+   ],
+   [
+    "No, thanks.",
+    "你都找到了，应该是 Yes"
+   ]
+  ],
+  "checkout:3": [
+   [
+    "No, I'm good. Can I pay by Apple?",
+    "说全 Apple Pay，pay with"
+   ],
+   [
+    "Yes, please. Can I pay with Apple Pay?",
+    "你不要袋子"
+   ]
+  ],
+  "checkout:5": [
+   [
+    "No, thank.",
+    "要说 thanks / thank you"
+   ],
+   [
+    "Yes, I want it.",
+    "你不要小票"
+   ]
+  ],
+  "return:0": [
+   [
+    "Hi, I want to give back this.",
+    "退货是 return this"
+   ],
+   [
+    "Hi, I'd like to buy this.",
+    "你是来退的"
+   ]
+  ],
+  "return:2": [
+   [
+    "It's too small. Can I change it to big?",
+    "尺码说 exchange it for a large"
+   ],
+   [
+    "It's too big. Can I exchange it for a large?",
+    "小了才要换大号"
+   ]
+  ],
+  "return:4": [
+   [
+    "Yes, here you go to.",
+    "多了 to：Here you go"
+   ],
+   [
+    "No, I lost it.",
+    "你有小票"
+   ]
+  ],
+  "fitting:0": [
+   [
+    "Excuse me, do you have this one middle size?",
+    "说 in a medium"
+   ],
+   [
+    "Excuse me, do you have this in a small?",
+    "你要中号"
+   ]
+  ],
+  "fitting:2": [
+   [
+    "Can I try on it?",
+    "代词放中间：try it on"
+   ],
+   [
+    "Can I take it off?",
+    "take off 是脱下"
+   ]
+  ],
+  "way:0": [
+   [
+    "Excuse me, where is subway go?",
+    "说 how do I get to the subway?"
+   ],
+   [
+    "Excuse me, how do I get to the airport?",
+    "你要去的是地铁站"
+   ]
+  ],
+  "way:2": [
+   [
+    "Is it long?",
+    "问距离说 Is it far?"
+   ],
+   [
+    "Is it expensive?",
+    "问的不是价格"
+   ]
+  ],
+  "way:4": [
+   [
+    "Thanks so many!",
+    "so much 才对"
+   ],
+   [
+    "No problem!",
+    "这是回应别人道谢"
+   ]
+  ],
+  "pharmacy:1": [
+   [
+    "Do you have medicine for head pain?",
+    "地道说法 something for a headache"
+   ],
+   [
+    "Do you have something for a stomachache?",
+    "你是头疼"
+   ]
+  ],
+  "pharmacy:3": [
+   [
+    "No. How many times should I eat it?",
+    "吃药用 take，不用 eat"
+   ],
+   [
+    "Yes. How often should I take it?",
+    "你没有过敏"
+   ]
+  ],
+  "how-old:1": [
+   [
+    "Thanks! He is one years old just now. And you?",
+    "中式说法：“刚满一岁”说 He just turned one."
+   ],
+   [
+    "Thanks! He just turned one. How old are you?",
+    "语法对，但问的是对方本人年龄，很失礼"
+   ]
+  ],
+  "how-old:3": [
+   [
+    "Yes, very fast. I agree with your opinion.",
+    "太书面生硬，口语说 Tell me about it."
+   ],
+   [
+    "Tell me about it. What happened?",
+    "把 Tell me about it 当成“说来听听”，这里它是“可不是嘛”"
+   ]
+  ],
+  "overweight:1": [
+   [
+    "Oh, how much is the overweighted money?",
+    "中式直译；超重费就叫 overweight fee"
+   ],
+   [
+    "Oh, how much do I pay you for heavy?",
+    "不完整，听着很怪；问 How much is the … fee?"
+   ]
+  ],
+  "overweight:3": [
+   [
+    "Okay, let me move a few things to my hand bag.",
+    "随身行李一般说 carry-on"
+   ],
+   [
+    "Okay, I take some things out to my carry-on.",
+    "缺 let me，时态也不对，像在命令"
+   ]
+  ],
+  "connection:0": [
+   [
+    "Excuse me, I have a transfer airplane to Chicago.",
+    "transfer airplane 不地道；转机说 connecting flight"
+   ],
+   [
+    "Excuse me, where is the gate B12 is?",
+    "语序错，多了一个 is"
+   ]
+  ],
+  "connection:2": [
+   [
+    "How long does it need to go there?",
+    "need 不这样用；问耗时用 How long does it take …?"
+   ],
+   [
+    "How long time to get there?",
+    "How long time 是中式说法，去掉 time"
+   ]
+  ],
+  "delay:1": [
+   [
+    "Oh no. Can you change me to next plane?",
+    "人不能被 change；说 put me on the next flight"
+   ],
+   [
+    "Oh no. Can you put me in the next flight?",
+    "上航班用 on，不是 in"
+   ]
+  ],
+  "delay:3": [
+   [
+    "That works. My bag will transfer itself?",
+    "听着像行李自己走；用被动 Will my bag be transferred?"
+   ],
+   [
+    "That's work. Will my bag be transferred?",
+    "That works（可以/行得通），不是 That's work"
+   ]
+  ],
+  "onboard:1": [
+   [
+    "I want chicken. Give me water.",
+    "太生硬；用 …, please 和 could I get …?"
+   ],
+   [
+    "Chicken, please. And could I get some waters?",
+    "water 不可数，不加 s"
+   ]
+  ],
+  "onboard:3": [
+   [
+    "Thanks. Can I change to that empty chair?",
+    "飞机座位说 seat，换座常用 switch"
+   ],
+   [
+    "Thanks. Is it okay if I switching to that empty seat?",
+    "if I 后面用原形 switch"
+   ]
+  ],
+  "customs:1": [
+   [
+    "I'm here for travel play.",
+    "中式说法；度假说 on vacation"
+   ],
+   [
+    "I come here to vacation.",
+    "不自然；固定说 I'm here on vacation."
+   ]
+  ],
+  "customs:3": [
+   [
+    "About two weeks. I live in a hotel in Manhattan.",
+    "live 是长期居住；短住用 I'm staying at"
+   ],
+   [
+    "Two weeks about. I'm staying at a hotel in Manhattan.",
+    "about 要放在数字前面"
+   ]
+  ]
+ },
+ "link": {
+  "checkin:1": [
+   [
+    4,
+    "tʃɛ kɪn"
+   ]
+  ],
+  "checkin:2": [
+   [
+    0,
+    "kə naɪ"
+   ]
+  ],
+  "checkin:3": [
+   [
+    1,
+    "kʊ daɪ"
+   ],
+   [
+    3,
+    "ɡɛ də"
+   ]
+  ],
+  "security:0": [
+   [
+    2,
+    "lɪk wɪd zaʊt"
+   ],
+   [
+    3,
+    "aʊ dəv"
+   ]
+  ],
+  "security:1": [
+   [
+    5,
+    "ðɪ saʊt"
+   ]
+  ],
+  "security:2": [
+   [
+    1,
+    "æn dʒʊr"
+   ]
+  ],
+  "security:3": [
+   [
+    1,
+    "ʃʊ daɪ"
+   ],
+   [
+    5,
+    "dʒæ kɪ dɪn"
+   ]
+  ],
+  "boarding:1": [
+   [
+    2,
+    "ɡru pɚ"
+   ]
+  ],
+  "boarding:3": [
+   [
+    3,
+    "wʌ nən"
+   ]
+  ],
+  "luggage:0": [
+   [
+    4,
+    "kʌ maʊt"
+   ]
+  ],
+  "luggage:2": [
+   [
+    1,
+    "ɪ dɪz"
+   ],
+   [
+    3,
+    "ɪt sə"
+   ]
+  ],
+  "luggage:3": [
+   [
+    1,
+    "træ kɪt"
+   ],
+   [
+    3,
+    "daʊ nən"
+   ],
+   [
+    5,
+    "dɪˈlɪ vɚ rɪt"
+   ]
+  ],
+  "table:2": [
+   [
+    2,
+    "əˈbaʊ də"
+   ]
+  ],
+  "table:3": [
+   [
+    4,
+    "sɪ daʊtˈsaɪd"
+   ]
+  ],
+  "table:4": [
+   [
+    2,
+    "pʊ tʃə"
+   ]
+  ],
+  "order:1": [
+   [
+    1,
+    "kə naɪ"
+   ]
+  ],
+  "order:2": [
+   [
+    1,
+    "fraɪ zɚ"
+   ],
+   [
+    3,
+    "sæ lə dɑn"
+   ]
+  ],
+  "order:3": [
+   [
+    2,
+    "æ nə"
+   ]
+  ],
+  "order:4": [
+   [
+    0,
+    "ɡɑ dɪt"
+   ],
+   [
+    2,
+    "ɛ ni θɪŋ ɡɛls"
+   ]
+  ],
+  "order:5": [
+   [
+    0,
+    "ðæt sɪt"
+   ]
+  ],
+  "bill:1": [
+   [
+    1,
+    "təˈɡɛ ðɚ rɚ"
+   ]
+  ],
+  "bill:2": [
+   [
+    2,
+    "kə naɪ"
+   ]
+  ],
+  "bill:3": [
+   [
+    2,
+    "wʊ dʒə"
+   ],
+   [
+    4,
+    "laɪ kə"
+   ]
+  ],
+  "coffee:0": [
+   [
+    2,
+    "kə naɪ"
+   ]
+  ],
+  "coffee:1": [
+   [
+    0,
+    "kə naɪ"
+   ],
+   [
+    2,
+    "ɡɛ də"
+   ]
+  ],
+  "coffee:2": [
+   [
+    0,
+    "hɑ dɚ"
+   ],
+   [
+    1,
+    "ɚ raɪst"
+   ]
+  ],
+  "coffee:3": [
+   [
+    1,
+    "wɪ ðoʊt"
+   ]
+  ],
+  "hotel-in:0": [
+   [
+    1,
+    "tʃɛ kɪŋ ɡɪn"
+   ]
+  ],
+  "hotel-in:1": [
+   [
+    4,
+    "tʃɛ kɪn"
+   ],
+   [
+    7,
+    "hæ və"
+   ]
+  ],
+  "hotel-in:2": [
+   [
+    0,
+    "ɡɑ dɪt"
+   ]
+  ],
+  "hotel-in:3": [
+   [
+    2,
+    "taɪ mɪz"
+   ]
+  ],
+  "hotel-in:4": [
+   [
+    5,
+    "brɛk fəs tɪz"
+   ],
+   [
+    6,
+    "ɪ zɑn"
+   ]
+  ],
+  "hotel-fix:0": [
+   [
+    3,
+    "kə naɪ"
+   ]
+  ],
+  "hotel-fix:1": [
+   [
+    5,
+    "ru mɪzənt"
+   ]
+  ],
+  "hotel-fix:3": [
+   [
+    2,
+    "kʊ dʒə"
+   ],
+   [
+    5,
+    "sʌm wʌ nʌp"
+   ]
+  ],
+  "hotel-fix:4": [
+   [
+    3,
+    "raɪ dʌp"
+   ]
+  ],
+  "ride:1": [
+   [
+    5,
+    "ðɪ səˈdrɛs"
+   ]
+  ],
+  "ride:3": [
+   [
+    4,
+    "ɔ fæt"
+   ],
+   [
+    7,
+    "meɪ nɛn trəns"
+   ]
+  ],
+  "checkout:0": [
+   [
+    1,
+    "dɪ dʒə"
+   ],
+   [
+    3,
+    "faɪn dɛv ri θɪŋ"
+   ]
+  ],
+  "checkout:2": [
+   [
+    2,
+    "ni də"
+   ]
+  ],
+  "checkout:3": [
+   [
+    3,
+    "kə naɪ"
+   ],
+   [
+    6,
+    "wɪ ðæ pəl"
+   ]
+  ],
+  "checkout:4": [
+   [
+    4,
+    "wɑn tʃɚ"
+   ]
+  ],
+  "return:1": [
+   [
+    4,
+    "wɪ ðɪt"
+   ]
+  ],
+  "return:2": [
+   [
+    3,
+    "kə naɪ"
+   ]
+  ],
+  "fitting:0": [
+   [
+    5,
+    "ðɪ sɪ nə"
+   ]
+  ],
+  "fitting:2": [
+   [
+    0,
+    "kə naɪ"
+   ],
+   [
+    3,
+    "ɪ dɑn"
+   ]
+  ],
+  "fitting:3": [
+   [
+    3,
+    "rum zɚ"
+   ]
+  ],
+  "way:2": [
+   [
+    0,
+    "ɪ zɪt"
+   ]
+  ],
+  "way:3": [
+   [
+    2,
+    "laɪ kə"
+   ]
+  ],
+  "pharmacy:0": [
+   [
+    2,
+    "kə naɪ"
+   ]
+  ],
+  "pharmacy:1": [
+   [
+    4,
+    "fɚ rə"
+   ]
+  ],
+  "pharmacy:3": [
+   [
+    3,
+    "ʃʊ daɪ"
+   ],
+   [
+    5,
+    "teɪ kɪt"
+   ]
+  ],
+  "pharmacy:4": [
+   [
+    1,
+    "pɪl zɛv ri"
+   ]
+  ],
+  "how-old:0": [
+   [
+    8,
+    "oʊl dɪz"
+   ]
+  ],
+  "how-old:1": [
+   [
+    5,
+    "haʊ wəˈbaʊt"
+   ]
+  ],
+  "how-old:2": [
+   [
+    0,
+    "ʃi zɔl moʊst"
+   ],
+   [
+    4,
+    "ɡroʊ wʌp"
+   ]
+  ],
+  "how-old:3": [
+   [
+    2,
+    "əˈbaʊ dɪt"
+   ],
+   [
+    7,
+    "wə zə"
+   ]
+  ],
+  "overweight:1": [
+   [
+    2,
+    "mʌ tʃɪz"
+   ]
+  ],
+  "overweight:3": [
+   [
+    1,
+    "lɛ mi"
+   ],
+   [
+    3,
+    "mu və"
+   ]
+  ],
+  "connection:0": [
+   [
+    3,
+    "hæ və"
+   ]
+  ],
+  "connection:2": [
+   [
+    2,
+    "dʌ zɪt"
+   ]
+  ],
+  "delay:1": [
+   [
+    2,
+    "kə njə"
+   ]
+  ],
+  "onboard:1": [
+   [
+    3,
+    "kʊ daɪ"
+   ]
+  ],
+  "onboard:3": [
+   [
+    1,
+    "ɪ zɪt"
+   ],
+   [
+    4,
+    "ɪ faɪ"
+   ]
+  ],
+  "customs:1": [
+   [
+    1,
+    "hɪ rɑn"
+   ]
+  ],
+  "customs:3": [
+   [
+    5,
+    "æ də"
+   ]
+  ],
+  "onboard:0": [
+   [
+    0,
+    "wʊ dʒu"
+   ]
+  ],
+  "customs:0": [
+   [
+    0,
+    "wʌt sðə"
+   ]
+  ]
+ }
+}

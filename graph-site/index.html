@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>词源图谱</title>
+<style>
+  html,body{margin:0;height:100%;background:#1e1e24;color:#ddd;font-family:-apple-system,"PingFang SC",sans-serif;overflow:hidden}
+  #g{position:fixed;inset:0}
+  header{position:fixed;top:0;left:0;right:0;padding:14px 16px;pointer-events:none;z-index:2}
+  header h1{margin:0;font-size:17px;font-weight:600;color:#eee}
+  header p{margin:4px 0 0;font-size:12px;color:#999}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 4px 0 10px;vertical-align:middle}
+  #card{position:fixed;left:12px;right:12px;bottom:max(16px,env(safe-area-inset-bottom));background:#2b2b33;border:1px solid #3a3a44;border-radius:14px;padding:14px 16px;display:none;z-index:3}
+  #card b{font-size:20px;color:#fff}
+  #card .t{font-size:12px;color:#999;margin-left:8px}
+  #card div{margin-top:6px;font-size:15px;line-height:1.5}
+  #card a{color:#8ab4f8;font-size:13px;text-decoration:none;margin-right:14px;display:inline-block;margin-top:4px}
+  #card{max-height:72vh;overflow-y:auto}
+  #card img{width:100%;border-radius:10px;margin-top:8px;display:block}
+  #card .ex{background:#24242b;border-radius:10px;padding:8px 10px}
+  #card .ex i{color:#fff}
+  #card .zh{color:#aaa;font-size:13px}
+  #card .sc{color:#ccc;font-size:13px}
+  #card button{background:#3a3a46;color:#fff;border:0;border-radius:16px;padding:5px 12px;font-size:13px;margin:6px 8px 0 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>词源图谱</h1>
+  <p><span class="dot" style="background:#e8a33d;margin-left:0"></span>词根<span class="dot" style="background:#7aa2f7"></span>学过的词<span class="dot" style="background:#777"></span>同根词</p>
+</header>
+<div id="g"></div>
+<div id="card"></div>
+<script src="force-graph.min.js"></script>
+<script src="data.js"></script>
+<script>
+function say(t){const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=0.9;const v=speechSynthesis.getVoices().find(v=>v.lang==='en-US');if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u);}
+const C={root:'#e8a33d',learned:'#7aa2f7',cognate:'#777'}, R={root:9,learned:6,cognate:4};
+const T={root:'词根',learned:'学过',cognate:'同根词'};
+let hi=null; const nb=new Map();
+GRAPH.links.forEach(l=>{[l.source,l.target].forEach((a,i)=>{const b=i?l.source:l.target;if(!nb.has(a))nb.set(a,new Set());nb.get(a).add(b);});});
+const card=document.getElementById('card');
+const G=ForceGraph()(document.getElementById('g'))
+  .graphData(GRAPH).backgroundColor('#1e1e24')
+  .nodeRelSize(1).nodeVal(n=>R[n.type]**2)
+  .linkColor(l=>!hi?'#4a4a55':(l.source.id===hi||l.target.id===hi)?'#bbb':'#2e2e36')
+  .linkWidth(l=>hi&&(l.source.id===hi||l.target.id===hi)?2:1)
+  .nodeCanvasObject((n,ctx,s)=>{
+    const dim=hi&&n.id!==hi&&!(nb.get(hi)||new Set()).has(n.id);
+    ctx.globalAlpha=dim?0.2:1;
+    ctx.beginPath();ctx.arc(n.x,n.y,R[n.type],0,2*Math.PI);ctx.fillStyle=C[n.type];ctx.fill();
+    const f=Math.max(12/s,n.type==='root'?5:3.5);
+    ctx.font=`${n.type==='root'?'600 ':''}${f}px -apple-system,sans-serif`;
+    ctx.textAlign='center';ctx.textBaseline='top';ctx.fillStyle=n.type==='cognate'?'#aaa':'#eee';
+    ctx.fillText(n.label,n.x,n.y+R[n.type]+1.5);
+    ctx.globalAlpha=1;
+  })
+  .nodePointerAreaPaint((n,col,ctx)=>{ctx.fillStyle=col;ctx.beginPath();ctx.arc(n.x,n.y,R[n.type]+6,0,2*Math.PI);ctx.fill();})
+  .onNodeClick(n=>{
+    hi=n.id;
+    const q=encodeURIComponent(n.label);
+    let h=`<b>${n.label}</b><span class="t">${T[n.type]}</span><div>${n.detail.split('｜').join('<br>')}</div>`;
+    if(n.type!=='root'){
+      h+=`<div><button onclick="say('${n.label}')">🔊 读单词</button>${n.example?`<button onclick="say(EX)">🔊 读例句</button>`:''}</div>`;
+      if(n.example)h+=`<div class="ex"><i>${n.example}</i><br><span class="zh">${n.zh}</span></div>`;
+      if(n.img)h+=`<img src="${n.img}" alt="">`;
+      if(n.scene)h+=`<div class="sc">🎬 ${n.scene}</div>`;
+      h+=`<div><a href="https://www.playphrase.me/#/search?q=${q}" target="_blank">🎞 刷影视台词</a><a href="https://youglish.com/pronounce/${q}/english/us" target="_blank">YouGlish 真人发音</a><a href="https://www.etymonline.com/word/${q}" target="_blank">查看词源</a></div>`;
+    }
+    window.EX=n.example||'';
+    card.innerHTML=h;card.scrollTop=0;
+    card.style.display='block';G.centerAt(n.x,n.y,500);
+  })
+  .onBackgroundClick(()=>{hi=null;card.style.display='none';})
+  .cooldownTicks(120).onEngineStop(()=>G.zoomToFit(400,60));
+G.d3Force('link').distance(l=>l.target.type==='root'?35:30);
+G.d3Force('charge').strength(-90);
+</script>
+</body>
+</html>

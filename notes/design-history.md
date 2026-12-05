@@ -1,0 +1,39 @@
+# 图谱 design history (moved out of project skill 2026-11-30)
+- 2026-11-24 graph-app/ rebuilt (Vite+React+Tailwind v4+Motion; cult-ui Expandable Screen, 3D Carousel). watch-grid.tsx hex bubble grid, sphere lens, inertia, network lines with signal dots. clip-player.tsx own YouTube player (3 clips/word, notes/clips.json; get clips via browser on youglish; sandbox bot-blocked). YouGlish widget dropped (needs host element with id).
+- 2026-11-25 map-listener.tsx: gold mic bottom-left, continuous en-US SR; bubbles = hidden treasure glow; progress localStorage practice-v1 (src/practice.ts, NEED=1).
+- 2026-11-26 feel.ts (bencho.dev reference): Web Audio plop/tick/ding, haptics, squish, glass highlight.
+- 2026-11-27 true sphere projection; Hark-style light theme, white cards fanned; whoosh removed; visual changes must be clearly visible. ui-moments (MIT) Snap Grid, Breath Orb, Like Burst. X block laid out separately, pinch zoom 0.3–1.5.
+- 2026-11-28 Pager (CSS scroll-snap native paging) accepted (舒服多); perf: __paused, ClipPlayer delayed mount. ding = soft kalimba pluck at burst time. Mic remembers state (mic-on).
+- Needs Safari / Add to Home Screen (in-app viewer forces fullscreen video).
+- 2026-12-01: Dialog page bottom 「真人怎么说」 = muted autoplay YouGlish clip; clips.json key dlg:<id> {video,start,caption,term}; mounts 1.5s after page, current page only. pharmacy/how-old still missing (YouGlish quota).
+- Daily task bc00533b (09:30 SGT) fills missing dlg:<id> clips, max 5/day.
+- 2026-12-01 07:0x: tap HUD badge → Records bottom sheet (App.tsx Records/MissCard): 最近记录, 错题 (unfixed misses w/ wrong pick + reason, 听, 重练), 易错重点 (missed ≥2). Data src/history.ts localStorage hist-v1, logged by role-play.tsx (logMiss/logHit/logPlay).
+- 2026-12-01 07:13 服务器存记录：代码已写未部署（deploy.sh /api/hist + /api/play 用 env.HIST；history.ts syncHist 合并）。等用户在 Cloudflare 建 KV ciyuan-hist 并绑定 HIST 到 ciyuan-graph（API 令牌无 KV 权限，浏览器 Google 登录被拦）。绑定后部署，并让看板 POST /api/play。
+- 2026-12-01 08:05 KV 已绑定（HIST → ns 3f18d454f99c4916bb8d1ac33c0d84c0，仅 production），/api/hist 同步已上线 index-DAHpE7oA.js；看板 edit 中（POST /api/play）。
+- 08:05 看板已改：每完成一段 POST /api/play。同步全链路完成，未真机测试。
+- 08:3x 首页读词改为情景版：map-listener 按 hub 关键词+各对话台词建词索引；说中的词→ window.__hop(ids) 金光球沿抛物线在 hub→相关对话间依次跳，每落一个球 burst+squish+五声音阶 note(k)；整句≥70% → celebrate。上线 index-CE0iKsmK.js。备份 /tmp/wg5.bak /tmp/ml1.bak。未真机测。
+- 08:4x 弹出小玩具：9 个透明 PNG 图标 graph-site/img/ico/<hub>.png（gpt-image-2 background transparent，160px 量化 ~5KB），光落到球上时从球里弹出（弹簧放大、上浮、摇摆、淡出），对话球用所属 hub 图标。上线 index-CoAmdi7e.js，worker 3.60MB。
+- 08:5x 读中屏幕外的球：__hop 每次落点都 roll() 平移地图把该球滑到中间（340ms ease）。上线 index-Ccwns1Kl.js。
+- 08:5x 用户：只要读对都先自动滚到最前 → 每步先 roll 360ms 到中间，到位后才炸光/弹玩具/响音；步距 480ms。上线 index-Dd7rs8nt.js。
+- 09:4x 用户：X 推荐加回来，不和情景混，以情景对话为主。build.py 末尾追加 hub:x + x:<word> / sent:<i> 节点（只连 hub:x），layoutBlocks 放右侧独立块；Pager 分块翻页（DS 情景 / XS 推荐）；评分只算情景。上线 index-DjW15QNW.js，51 节点。任务 18b69315 无需改。
+- 09:5x 用户（IMG_6475）：滚来滚去眼花 → __hop 只滚到最接近的情景（ds[0]，已在中间或同一个就不滚），停住后炸光+小玩具；其余关联情景由金色脉冲沿连线几乎直线同时传出（间隔70ms），到达只弹泡泡不滚；被遮住的也只弹。map-listener 先放 ds[0]，busy 1.3s。上线 index-BX1MgmpE.js。备份 /tmp/wg6.bak /tmp/ml2.bak。
+- 09:5x 用户：小玩具被挡住 → 图标改画在气泡上层的独立 canvas（cvTop, z-1000）。备份 /tmp/wg7.bak。
+- 09:5x 用户：利用空白背景 → s.parade：读对时背景(底层 canvas, 气泡后)放一个约 95% 屏宽、20% 透明的大玩具横穿：taxi 右→左颠簸、airport 右下→左上起飞、cafe/restaurant 从下浮起、street 大头针掉下弹、hotel/health 放大，其余右→左。同类 2.8s 内不重复。备份 /tmp/wg8.bak。
+- 10:0x 用户：背景玩具不抖、更大更清晰、所有玩具都要、以后自动加；建筑类像卡牌从底下翻起弹出；其余自由发挥。→ graph-site/img/ico/big/<hub>.webp（原图 /tmp/ico 1536px 裁边→560px WebP q72 ~30KB）；背景大玩具 0.7×长边、32% 透明：taxi 右→左平移、airport 右下→左上起飞、hotel/restaurant/cafe/shop/health 卡牌底边翻起（弹性 scaleY），street 大头针从天落、family 奶瓶中间弹出；新 hub 默认卡牌翻起。toy() 按任何 hub key 懒加载 img/ico/<hub>.png + big/<hub>.webp?v=2（裸 URL 曾被边缘缓存 404）。规则：以后新增 hub 必须生成这两张玩具图（gpt-image-2 透明 3D 小玩具风格，同 icons-sheet）。deploy.sh 支持 webp。worker ~3.95MB。上线 index-GcerplVt.js。
+- 10:1x 用户三点：①打开直接主页：?play= 不再自动进关卡，只清参数并在地图上闪一下；②X 推荐换真人感配音：graph-site/tts_x.py 生成 audio/x/<md5>.mp3（gpt-4o-mini-tts coral），build.py 输出 GRAPH.tts {text:src}，App say() 优先播；deploy.sh 每次先跑 tts_x.py 8（只补缺）；③徽章页改成深色游戏成就页：大徽章+%+进度+闯过/满分/待改错题，最近记录列表（缩略图+环形%），点进去看该情景详情（大图、最好%、再闯一次、闯关记录、这段错题）。worker 4.40MB。上线 index-QA_nMS-w.js。备份 /tmp/App11.bak。
+- 10:2x 用户：进情景页主页麦克风不停、页内语音有问题、hotel 没小玩具、要下拉回主页。改：isExpanded 发 page-open/page-close 事件，map-listener 进页暂停、关页恢复；DialogPage 自己连续听（mic-on=1 时自动，否则点提示条开），读到任一句对话/重点句 ≥60% → 自动开始闯关 auto 语音模式，RolePlay auto 时每轮自动听，没听对自动重听≤3次；Pager 顶部下拉 >120px 关页（✕保留）。hotel 玩具资源正常（钥匙牌卡牌翻起），之前在情景页里读时地图被暂停所以看不到。上线 index-BqctuWL9.js。备份 /tmp/App12.bak /tmp/rp3.bak /tmp/ml3.bak。
+- 10:3x 用户：成就页要像之前露半截 + X 推荐没连读。改：Records 用 createPortal 到 body（z-2000，之前被 header 的 z-10 压住，所以麦克风/再看盖在上面），深色底部半屏 64vh、可下拉关、上面露地图；详情在卡片内推入。X 连读：graph-site/link_x.py（gpt-5.6-sol via vps 中转，每次补 4 条缺的）写 graph.json recommended.link {text:[[i,IPA]]}，build.py 输出 GRAPH.xlink，WordPage 标题和例句用 Linked；deploy.sh 每次跑 link_x（只补缺）。21/24 有数据（3 条判断无明显连读）。
+- 10:3x 用户：语音开始闯关后对面台词没自动播。原因：语音触发没有点击，iOS Audio 未解锁。改 voice.ts：首次任意触摸用静音 mp3 解锁（成功才算），role-play auto 模式 NPC 首句延迟 900ms/之后 600ms 让麦克风交还音频。备份 /tmp/voice2.bak。
+- 10:3x 用户要读时有文字反馈：role-play 识别改 interimResults，选项里已读出的词实时变绿，结束后没听到的词灰+橙下划线，显示 🎙实时文字 + 读对N%。修 Linked 长句不换行溢出（空格移出 nowrap）。备份 /tmp/rp4.bak /tmp/ln2.bak。
+- 10:4x 用户报 bug/卡顿/文字超框：role-play 识别改稳——Safari 不给 isFinal 时 onend 也判分，1.3s 静音自动停，语音模式出错也重试；气泡/选项 overflow-wrap:anywhere；页面监听 setPh 节流 180ms。备份 /tmp/rp5.bak /tmp/App13.bak。
+- 2026-12-01 11:5x 用户：卡片往上拨也回主页 → pullClose 双向：顶部下拉或底部上推 >120px 飞走回主页。index-Bhk475K5.js。备份 /tmp/App14.bak。
+- 2026-12-01 13:0x 用户：调小音量也强行外放 → voice.ts navigator.audioSession：平时 ambient（跟静音键/媒体音量），麦克风识别时 play-and-record，停后 300ms 切回。live index-Dh5TBf7D.js。备份 /tmp/voice2.bak /tmp/ml.bak /tmp/rp6.bak /tmp/App15.bak。未真机测。
+- 2026-12-01 15:2x 用户：好卡 → watch-grid 性能：常驻弱金光静态（只有强光/激活闪烁），box-shadow/opacity/filter/zIndex 量化后变化才写，看不见的泡泡 visibility hidden，根泡泡去掉 backdrop-blur，canvas dpr 上限 2。备份 /tmp/wg5.bak。
+- 2026-12-01 21:0x 用户：读慢就失效 → role-play 识别 continuous，停顿不再结束；已匹配≥60%才提前判，否则静音 2.6s 才判（已匹配 0.9s），整轮上限 15s。备份 /tmp/rp7.bak。
+- 2026-12-01 21:1x 用户：过关后接着下一关 → role-play 结束卡加绿色「下一关：<label> ›」4 秒倒计时自动进入（DLG 顺序，nextLevel），点再玩一次/看完整对话取消；语音模式延续（__autovoice）；已挂载邻页用 level-start 事件开局。备份 /tmp/App16.bak /tmp/rp8.bak。
+- 2026-12-01 22:1x 用户：旧机械语音蹦出来重叠 → voice.ts play() 加 token：新句子使旧调用失效；AbortError 不再回退 TTS；只有当前句真失败且没播放才回退；兜底计时改为按真实 duration。备份 /tmp/voice3.bak。
+- 2026-12-01 22:2x 用户：苹果不停弹「Microphone access allowed」→ map-listener 续命重启复用同一实例、30ms 内重启、期间不切 audioSession（held ref），只有关麦才 micOff。备份 /tmp/ml2.bak。
+- 2026-12-02 10:0x 用户「x可以也有交互么」→ src/components/x-quiz.tsx：X 词=猜意思/填空/跟读，X 句=选意思/拼句(≤9词)/跟读；WordPage 顶部粉色「▶ 玩一下 最好N%」，结束 % + 下一个（__xauto 自动开下一个）。最好分 localStorage xplay-v1，logPlay 进 /api/hist。备份 /tmp/App17.bak。
+- 2026-12-02 10:4x 用户：记录/外面随进度更新图片/自动推荐今天学哪个 → src/today.ts(progress,todayPick=按顺序第一个没玩过，全玩过取最低分,timesPlayed)；watch-grid 情景泡泡未玩=灰淡，玩过=彩色+最好%徽章(≥70金)，今天推荐=绿色脉冲环+「今天」；右下胶囊「今天学 X ›」；开始闯关按钮加「玩过 N 次」。备份 /tmp/wg6.bak。
+- 2026-12-02 11:0x 用户「做过不用每次重新来」→ nextLevel 跳过玩过的（全玩过取最低分）；地图打开时中心对准 todayPick。备份 /tmp/App18.bak。
+- 2026-12-02 11:2x 用户嫌绿圈丑 → 去掉绿环和「今天」标，改为今天的泡泡每 6 秒跳两下。备份 /tmp/wg7.bak。

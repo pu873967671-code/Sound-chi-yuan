@@ -1,0 +1,16 @@
+@import "tailwindcss";
+html,body,#root{height:100%;margin:0;background:#a9b6cc;color:#1c1c1e;font-family:-apple-system,"PingFang SC",sans-serif;overscroll-behavior:none}
+
+/* Hark-style soft blue-grey wallpaper with a slow light drift */
+.wall{background:radial-gradient(60% 45% at 50% 70%,rgba(232,238,247,.95),rgba(232,238,247,0) 70%),radial-gradient(70% 60% at 15% 10%,#9db0cf,rgba(157,176,207,0) 70%),radial-gradient(60% 60% at 90% 30%,#b7c2d6,rgba(183,194,214,0) 70%),linear-gradient(180deg,#9aabc6,#c3ccdb 60%,#aeb9cc);background-size:140% 140%,120% 120%,120% 120%,100% 100%;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{0%{background-position:50% 60%,0% 0%,100% 0%,0 0}100%{background-position:45% 75%,15% 10%,85% 15%,0 0}}
+
+/* while a card is being swiped, iframes stop eating touches and repainting */
+body.swiping iframe { pointer-events: none; }
+
+.pager { scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.pager::-webkit-scrollbar { display: none; }
+
+/* badge shine sweep */
+.badge-shine { animation: badge-shine 3.2s ease-in-out infinite; }
+@keyframes badge-shine { 0%, 55% { transform: skewX(-20deg) translateX(0); } 100% { transform: skewX(-20deg) translateX(80px); } }
