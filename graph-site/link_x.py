@@ -1,5 +1,7 @@
 # 连读 marks for X 推荐 sentences: graph.json recommended.link {text: [[wordIdx, "IPA"]]}; wordIdx = word (split on " ") that links into the next. Only fills missing.
 import json,os,subprocess,re
+AUTH=["-H","Authorization: Bearer "+os.environ["OPENAI_API_KEY"]] if os.environ.get("OPENAI_API_KEY") else []  # Hark injects the key on the wire; other hosts set OPENAI_API_KEY
+BASE=os.environ.get("OPENAI_BASE_URL","https://vps.afgpcn.cc.cd/v1")
 P=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 gp=f"{P}/notes/graph.json"; g=json.load(open(gp,encoding="utf-8")); r=g.get("recommended") or {}
 L=r.setdefault("link",{})
@@ -10,7 +12,7 @@ if todo:
       "Words are split by single spaces, 0-indexed. Each spot = [i, \"IPA of words i and i+1 joined\"], e.g. 'Hi, I'd like to check in.' -> [[4,\"tʃɛ kɪn\"]]. Max 3 spots per sentence, only clear ones, [] if none. "
       "Return ONLY a JSON object mapping each sentence exactly to its list.\n"+json.dumps(todo,ensure_ascii=False))
     body=json.dumps({"model":"gpt-5.6-sol","messages":[{"role":"user","content":prompt}]})
-    out=subprocess.run(["curl","-s","-m","50","https://vps.afgpcn.cc.cd/v1/chat/completions","-H","Content-Type: application/json","-d",body],capture_output=True,text=True).stdout
+    out=subprocess.run(["curl","-s","-m","50",BASE+"/chat/completions","-H","Content-Type: application/json",*AUTH,"-d",body],capture_output=True,text=True).stdout
     try:
         c=json.loads(out)["choices"][0]["message"]["content"]; m=json.loads(re.search(r"\{.*\}",c,re.S).group(0))
         for t in todo:

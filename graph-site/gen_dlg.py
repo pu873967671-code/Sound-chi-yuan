@@ -1,12 +1,14 @@
 # Generate missing image + voice clips for dialogues: python3 gen_dlg.py id1 id2 ...
 import json,os,subprocess,sys,base64,io
 from PIL import Image
+AUTH=["-H","Authorization: Bearer "+os.environ["OPENAI_API_KEY"]] if os.environ.get("OPENAI_API_KEY") else []  # Hark injects the key on the wire; other hosts set OPENAI_API_KEY
+BASE=os.environ.get("OPENAI_BASE_URL","https://vps.afgpcn.cc.cd/v1")
 P=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 d=json.load(open(f"{P}/notes/dialogues.json",encoding="utf-8"))
 V={"You":"ash","Agent":"coral","Staff":"sage","Attendant":"shimmer","Officer":"onyx","Server":"nova","Clerk":"verse","Driver":"fable"}
-API="https://vps.afgpcn.cc.cd/v1"
+API=BASE
 def curl(url,body,out):
-    return subprocess.run(["curl","-s","-m","240","-o",out,"-w","%{http_code}",url,"-H","Content-Type: application/json","-d",json.dumps(body)],capture_output=True,text=True).stdout
+    return subprocess.run(["curl","-s","-m","240","-o",out,"-w","%{http_code}",url,"-H","Content-Type: application/json",*AUTH,"-d",json.dumps(body)],capture_output=True,text=True).stdout
 def tts(text,voice,f):
     if os.path.exists(f): return
     raw=f+".raw"

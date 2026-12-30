@@ -9,5 +9,9 @@
  "connection": 100,
  "delay": 50,
  "onboard": 50,
- "customs": 100
+ "customs": 100,
+ "coffee": 67,
+ "hotel-fix": 100,
+ "ride": 100,
+ "checkout": 67
 }

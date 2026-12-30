@@ -99,6 +99,126 @@
   "extra": {
    "lang": "拉丁",
    "meaning": "外面、之外"
+  },
+  "cad": {
+   "lang": "拉丁",
+   "meaning": "落下 (cadere)"
+  },
+  "plex": {
+   "lang": "拉丁",
+   "meaning": "折叠、编织 (plectere)"
+  },
+  "pend": {
+   "lang": "拉丁",
+   "meaning": "悬挂、倾向 (pendere)"
+  },
+  "port": {
+   "lang": "拉丁",
+   "meaning": "carry 搬运"
+  },
+  "nomos": {
+   "lang": "希腊",
+   "meaning": "law 法则"
+  },
+  "duc": {
+   "lang": "拉丁",
+   "meaning": "lead 引领"
+  },
+  "pret": {
+   "lang": "Latin",
+   "meaning": "价格、价值 (pretium)"
+  },
+  "reg": {
+   "lang": "Latin",
+   "meaning": "拉直、引导、统治 (regere)"
+  },
+  "it": {
+   "lang": "Latin",
+   "meaning": "走 (ire/itus)"
+  },
+  "noc": {
+   "lang": "拉丁",
+   "meaning": "nocere 伤害"
+  },
+  "terr": {
+   "lang": "拉丁",
+   "meaning": "terrere 使颤抖、吓"
+  },
+  "ag": {
+   "lang": "拉丁",
+   "meaning": "agere 驱动、做事"
+  },
+  "form": {
+   "lang": "拉丁",
+   "meaning": "forma 形状、模子"
+  },
+  "hodos": {
+   "lang": "希腊语",
+   "meaning": "路、道路"
+  },
+  "elektron": {
+   "lang": "希腊语",
+   "meaning": "琥珀（摩擦生静电）"
+  },
+  "atmos": {
+   "lang": "希腊语",
+   "meaning": "水汽、蒸气"
+  },
+  "sphaira": {
+   "lang": "希腊语",
+   "meaning": "球"
+  },
+  "theos": {
+   "lang": "希腊语",
+   "meaning": "神"
+  },
+  "fundere": {
+   "lang": "拉丁",
+   "meaning": "倾倒、浇灌"
+  },
+  "vulnus": {
+   "lang": "拉丁",
+   "meaning": "伤口"
+  },
+  "premere": {
+   "lang": "拉丁",
+   "meaning": "压"
+  },
+  "tom": {
+   "lang": "希腊语",
+   "meaning": "切（temnein）"
+  },
+  "plorare": {
+   "lang": "拉丁语",
+   "meaning": "喊叫、哭喊（plorare）"
+  },
+  "limes": {
+   "lang": "拉丁",
+   "meaning": "limes/limen 边界、门槛"
+  },
+  "duo": {
+   "lang": "拉丁",
+   "meaning": "duo 二 (duplus 两倍)"
+  },
+  "capt": {
+   "lang": "拉丁",
+   "meaning": "capere/captare 抓、取"
+  },
+  "proto": {
+   "lang": "Greek",
+   "meaning": "protos 第一、最初"
+  },
+  "agon": {
+   "lang": "Greek",
+   "meaning": "agon 竞赛、斗争"
+  },
+  "batt": {
+   "lang": "Latin",
+   "meaning": "battuere 击打"
+  },
+  "odi": {
+   "lang": "Latin",
+   "meaning": "odium 憎恨"
   }
  },
  "cognates": [
@@ -221,258 +341,258 @@
   }
  },
  "recommended": {
-  "source": "X @FanPiny 点赞+转发+收藏（2026-12-03 更新）",
+  "source": "X @FanPiny 点赞+转发+收藏（2026-12-30 更新）",
   "topics": [
-   "海外支付卡与订阅 Claude",
-   "设计趋势：现代设计为何不敢冒险",
-   "Gemini Neon vs Claude 模型体验",
-   "Midjourney Niji 8 / Seedream 5.5 角色与时尚图",
-   "Wise 跨境账户 KYC 填名坑",
-   "独立游戏与猫咪解谜（Catomino）",
-   "AI 视频生成（Grok Imagine）",
-   "像素动画：最少帧数做旋转"
+   "GPT-6.3 Astra 多模态/3D 生成",
+   "Persona 5 风格 Web UI 组件",
+   "AI 订阅封号与退款争议（Claude）",
+   "AI 编程/封号与住宅 IP 环境（Claude）",
+   "AI 额度翻倍与年末促销（Hark）",
+   "Claude + Blender 做 3A 画质 3D",
+   "恐怖游戏 Reanimal",
+   "AI 游戏开发/动画角色（Tensei.EXE、Asmongold AI boss）"
   ],
   "words": [
    {
-    "word": "parade",
+    "word": "refund",
     "roots": [
-     "par"
+     "fundere"
     ],
-    "meaning_zh": "摆开阵势、准备展示→游行",
-    "example": "Beautiful day in NYC for the 100th Macy's Thanksgiving Day Parade!",
-    "zh": "纽约迎来第100届梅西感恩节大游行，天气真好！",
-    "scene": "队伍整装摆开，一路展示过街。同根：prepare、repair、separate。",
-    "src": "@LisaSu 点赞",
-    "url": "https://x.com/LisaSu/status/2126766074297188403",
-    "image": "https://pbs.twimg.com/media/HYPKd3oWUAADktT?format=jpg&name=medium"
+    "meaning_zh": "re(回)+fundere(倒)→把钱倒回去→退款",
+    "example": "...and now they refuse to refund my subscription!",
+    "zh": "现在他们还拒绝退我订阅费！",
+    "scene": "把水倒回杯子里=把钱倒回给你；同根：fusion、confuse、transfusion",
+    "src": "@secfathy 点赞",
+    "url": "https://x.com/secfathy/status/2132022645541503018",
+    "image": "https://pbs.twimg.com/media/HZZ3LveWEAA05dk?format=jpg&name=medium"
    },
    {
-    "word": "announce",
+    "word": "vulnerable",
     "roots": [
-     "nunt"
+     "vulnus"
     ],
-    "meaning_zh": "向（众人）派信使传话→宣布",
-    "example": "Time to announce the collab apparel!!",
-    "zh": "是时候公布联名服饰啦！！",
-    "scene": "信使跑上高台，扯开嗓子向全城喊话。同根：pronounce、denounce、renounce。",
-    "src": "@yuuki_yuduru 点赞",
-    "url": "https://x.com/yuuki_yuduru/status/2127074563787997449",
-    "image": "https://pbs.twimg.com/media/HYThWSOaoAAIC_N?format=jpg&name=medium"
+    "meaning_zh": "vulnus(伤口)+able→容易受伤的→脆弱的、有漏洞的",
+    "example": "...ask it to find and fix security vulnerabilities in my OWN codebase",
+    "zh": "让它在我自己的代码里找出并修复安全漏洞",
+    "scene": "盔甲上露出的一道伤口；同根：vulnerability、invulnerable、wound(同源近义)",
+    "src": "@Bagdex 点赞",
+    "url": "https://x.com/Bagdex/status/2132105656585113872",
+    "image": "https://pbs.twimg.com/media/HZbCcYPWUAAiAOa?format=png&name=medium"
    },
    {
-    "word": "model",
+    "word": "depression",
     "roots": [
-     "mod"
+     "premere"
     ],
-    "meaning_zh": "小尺度、量好的样板→模型→模特",
-    "example": "Shibuya Aesthetic x Fashion Models",
-    "zh": "涩谷美学 × 时装模特",
-    "scene": "工匠按比例缩小的量尺做出样板，大家照着它来。同根：modern、modify、moderate。",
-    "src": "@The_Sycomore 收藏",
-    "url": "https://x.com/The_Sycomore/status/2127418395356532953",
-    "image": "https://pbs.twimg.com/media/HYYaEjQX0AAeM3J?format=jpg&name=medium"
+    "meaning_zh": "de(向下)+premere(压)→往下压→低落、抑郁、凹陷",
+    "example": "Jim Carrey created these incredible paintings while battling depression.",
+    "zh": "金·凯瑞在与抑郁症斗争期间画下了这些惊人的画作",
+    "scene": "一块大石压在胸口；同根：press、impress、express、suppress",
+    "src": "@Cinema_says 点赞",
+    "url": "https://x.com/Cinema_says/status/2131830377111293973",
+    "image": "https://pbs.twimg.com/media/HZXISoiakAAQOfS?format=jpg&name=medium"
    },
    {
-    "word": "idol",
+    "word": "perspective",
     "roots": [
-     "eid"
+     "spect"
     ],
-    "meaning_zh": "幻影、看到的影像→被膜拜的偶像→爱豆",
-    "example": "An idol with a very sexy lower body",
-    "zh": "一位下半身线条超性感的偶像",
-    "scene": "神龛里被人仰望的影像，如今站上舞台被万人追。同根：idea、identify（同源说法）、American Idol。",
-    "src": "@jqu0jk 收藏",
-    "url": "https://x.com/jqu0jk/status/2127003987773972750",
-    "image": "https://pbs.twimg.com/media/HYSi2hcaYAAOalq?format=jpg&name=medium"
+    "meaning_zh": "per(穿过)+spect(看)→透过去看→视角、透视、看法",
+    "example": "Components that push perspective when you use them",
+    "zh": "用起来会推动透视感的组件",
+    "scene": "透过窗口看远处的路越来越窄；同根：prospect、inspect、respect",
+    "src": "@crtvTeknologist 点赞",
+    "url": "https://x.com/crtvTeknologist/status/2135787598815559705"
    },
    {
-    "word": "integrity",
+    "word": "anatomy",
     "roots": [
-     "teg"
+     "tom"
     ],
-    "meaning_zh": "没被碰过、完整无缺→品行完整→正直诚信",
-    "example": "a man of extraordinary wisdom, kindness, and integrity",
-    "zh": "一位拥有非凡智慧、善良和正直的人",
-    "scene": "一块没被碰缺角的完整玉。同根：integer（整数）、integrate（整合）、intact（完好）。",
-    "src": "@tim_cook 点赞",
-    "url": "https://x.com/tim_cook/status/2127909918565126393",
-    "image": "https://pbs.twimg.com/media/HYfavdvbsAAAupw?format=jpg&name=medium"
+    "meaning_zh": "ana(向上)+tom(切)→切开来看→解剖学、人体结构",
+    "example": "Anatomy adapted from @azakhary 's Humanoit demo (BodyParts3D).",
+    "zh": "解剖结构改编自 Humanoit 演示（BodyParts3D）",
+    "scene": "医生一刀切开看内部结构；同根：atom(不可切)、tomography、appendectomy",
+    "src": "@MENGYIZHANG10 收藏",
+    "url": "https://x.com/MENGYIZHANG10/status/2134704629997019265"
    },
    {
-    "word": "personality",
+    "word": "explore",
     "roots": [
-     "person"
+     "plorare"
     ],
-    "meaning_zh": "演员的面具→角色→一个人的个性",
-    "example": "40+ cats with real personalities",
-    "zh": "40多只有真实个性的猫",
-    "scene": "戏台上戴面具说话的演员。同根：person、personal、persona（人设）。",
-    "src": "@IndieGameJoe 收藏",
-    "url": "https://x.com/IndieGameJoe/status/2127512249484931541"
+    "meaning_zh": "ex(向外)+plorare(喊叫)→猎人向外喊叫驱赶猎物→探索",
+    "example": "keep exploring. keep designing. or AI will replace you sooner than you think",
+    "zh": "保持探索，保持设计，否则 AI 会比你想的更快取代你",
+    "scene": "猎人在林中大喊开路；同根：deplore、implore、plorare→哭喊",
+    "src": "@dom_strykowski 收藏",
+    "url": "https://x.com/dom_strykowski/status/2134741726472323551"
    },
    {
-    "word": "demand",
+    "word": "limit",
     "roots": [
-     "mand"
+     "limes"
     ],
-    "meaning_zh": "de-「完全」+ 把事交到手里→命令→强烈要求",
-    "example": "every one has its own voice, temper and strict demands",
-    "zh": "每只猫都有自己的声音、脾气和严格要求",
-    "scene": "把任务硬塞进你手里。同根：command（指挥）、commend（托付→称赞）、mandate（授权）。",
-    "src": "@IndieGameJoe 收藏",
-    "url": "https://x.com/IndieGameJoe/status/2127512249484931541"
+    "meaning_zh": "limes(田界、门槛)→划定边界→限额、上限",
+    "example": "All paid usage limits have been doubled through Jan 1 at no cost.",
+    "zh": "所有付费使用额度到 1 月 1 日前免费翻倍。",
+    "scene": "罗马田埂上的界石；同根：eliminate(送出门槛外)、preliminary、sublime",
+    "src": "@adcock_brett 点赞",
+    "url": "https://x.com/adcock_brett/status/2136903606473572729",
+    "image": "https://pbs.twimg.com/media/HafKjfWaUAAM18I?format=jpg&name=medium"
    },
    {
-    "word": "legend",
+    "word": "double",
     "roots": [
-     "leg"
+     "duo",
+     "plex"
     ],
-    "meaning_zh": "legenda「该被朗读的东西」→圣徒传记→传奇人物",
-    "example": "Top of the class legends of what we do!!!",
-    "zh": "我们这行最顶尖的传奇！",
-    "scene": "修道院里每天朗读的英雄故事。同根：lecture（讲课）、legible（可读的）、college（一起被选出的人）。",
-    "src": "@SamuelLJackson 点赞",
-    "url": "https://x.com/SamuelLJackson/status/2127861336160030813",
-    "image": "https://pbs.twimg.com/media/HYeumzQWsAExsSF?format=jpg&name=medium"
+    "meaning_zh": "duo(二)+plicare(折叠)→折成两层→两倍",
+    "example": "All paid usage limits have been doubled through Jan 1 at no cost.",
+    "zh": "所有付费使用额度到 1 月 1 日前免费翻倍。",
+    "scene": "一张布对折成两层；同根：duplicate、duet、duplex",
+    "src": "@adcock_brett 点赞",
+    "url": "https://x.com/adcock_brett/status/2136903606473572729",
+    "image": "https://pbs.twimg.com/media/HafKjfWaUAAM18I?format=jpg&name=medium"
    },
    {
-    "word": "pattern",
+    "word": "chase",
     "roots": [
-     "pater"
+     "capt"
     ],
-    "meaning_zh": "patron「父亲般的榜样」→可仿照的样板→图案",
-    "example": "The pattern on a manhole cover I saw on my way home",
-    "zh": "我回家路上看到的井盖上的图案",
-    "scene": "孩子照着父亲的样子学。同根：paternal（父亲的）、patron（赞助人）、patriot（爱国者）。",
-    "src": "@c_poring 点赞",
-    "url": "https://x.com/c_poring/status/2127935000641438019",
-    "image": "https://pbs.twimg.com/media/HYfxmiIbAAAT0gH?format=jpg&name=medium"
+    "meaning_zh": "captare(使劲抓)→伸手去抓→追赶",
+    "example": "This chase in Reanimal still gives me nightmares.",
+    "zh": "Reanimal 里的这段追逐戏到现在还让我做噩梦。",
+    "scene": "猎人伸手要抓住猎物，一路追；同根：capture、captive、catch",
+    "src": "@VideoArtGame 点赞/收藏",
+    "url": "https://x.com/VideoArtGame/status/2137217693518553333"
    },
    {
-    "word": "poison",
+    "word": "protagonist",
     "roots": [
-     "pot"
+     "proto",
+     "agon"
     ],
-    "meaning_zh": "potio「一口喝的东西」→药水→毒药",
-    "example": "he was badly poisoned by hospital syrniki made with palm oil",
-    "zh": "他被医院用棕榈油做的奶酪饼严重毒到了",
-    "scene": "一杯可疑的饮料。同根：potion（魔药）、potable（可饮用的）、symposium（一起喝→研讨会）。",
-    "src": "@zgldz 点赞",
-    "url": "https://x.com/zgldz/status/2127303918258434222"
+    "meaning_zh": "protos(第一)+agonistes(竞技者)→古希腊戏剧的头号演员→主角",
+    "example": "They will be the main protagonists of Tensei.EXE's anime.",
+    "zh": "他们将是《Tensei.EXE》动画的主角。",
+    "scene": "擂台上第一个登场的竞技者；同根：prototype、agony、antagonist",
+    "src": "@suji_pop 点赞",
+    "url": "https://x.com/suji_pop/status/2137503999196836287"
    },
    {
-    "word": "animation",
+    "word": "combat",
     "roots": [
-     "anima"
+     "batt"
     ],
-    "meaning_zh": "anima「气息、灵魂」→赋予生命→动画",
-    "example": "How to create a spinning animation with the fewest frames possible.",
-    "zh": "如何用最少的帧做出旋转动画。",
-    "scene": "静止的画突然\"有了灵魂\"动起来。同根：animal（有气息的生物）、animate（使生动）、unanimous（一条心）。",
-    "src": "@denchan_BSpro 收藏",
-    "url": "https://x.com/denchan_BSpro/status/2128611485291311344"
+    "meaning_zh": "com(相互)+battuere(击打)→互相对打→战斗",
+    "example": "I'm testing out combat in the field.",
+    "zh": "我正在野外测试战斗系统。",
+    "scene": "两人面对面你一拳我一拳；同根：battle、battery、debate",
+    "src": "@Lovemandoo 收藏",
+    "url": "https://x.com/Lovemandoo/status/2137724218452369862"
    },
    {
-    "word": "strange",
+    "word": "annoying",
     "roots": [
-     "extra"
+     "odi"
     ],
-    "meaning_zh": "extraneus「外面来的」→外人的→陌生的→奇怪的",
-    "example": "It's strange, but pretty cool, isn't it?",
-    "zh": "有点怪，但挺酷的，对吧？",
-    "scene": "门外走来一个陌生人。同根：extra（额外）、extraordinary（超乎寻常）、stranger（陌生人）。",
-    "src": "@denchan_BSpro 收藏",
-    "url": "https://x.com/denchan_BSpro/status/2128611485291311344"
+    "meaning_zh": "in odio(处于被憎恶中)→令人厌烦",
+    "example": "It's really annoying having a teammate just stand there watching.",
+    "zh": "队友就站在那儿看着真的很烦。",
+    "scene": "队友杵着不动，你一脸嫌弃；同根：odious、annoy、noisy不同源",
+    "src": "@Lovemandoo 收藏",
+    "url": "https://x.com/Lovemandoo/status/2137724218452369862"
    }
   ],
   "sentences": [
    {
-    "text": "You'll see.",
-    "zh": "你会看到的／走着瞧。",
-    "scene": "神秘一笑，留个悬念。",
-    "src": "@elonmusk 点赞",
-    "url": "https://x.com/elonmusk/status/2126063829398573212"
+    "text": "Looks like it's been a busy year for me lol",
+    "zh": "看来我这一年挺忙的哈哈。",
+    "scene": "Looks like = 看起来像是；美剧里总结局面的口头禅",
+    "src": "@Teknium 点赞",
+    "url": "https://x.com/Teknium/status/2131130262004318533",
+    "image": "https://pbs.twimg.com/media/HZNLrFnaoAACOd7?format=jpg&name=medium"
    },
    {
-    "text": "It's hard to believe this is just for developing a VTuber production kit!!",
-    "zh": "真难相信这只是为了开发一个 VTuber 制作工具包！",
-    "scene": "\"It's hard to believe…\"：惊叹某事超出预期的万能句。",
-    "src": "@lnkiai 转发",
-    "url": "https://x.com/lnkiai/status/2113474878468931875",
-    "image": "https://pbs.twimg.com/media/HVSSMjVbMAAOAGf?format=jpg&name=medium"
+    "text": "You don't even need to know Blender.",
+    "zh": "你甚至不需要会 Blender。",
+    "scene": "don't even need to = 甚至都不需要；强调门槛低",
+    "src": "@PJaccetturo 收藏",
+    "url": "https://x.com/PJaccetturo/status/2131033699370360918"
    },
    {
-    "text": "Hey, eyes up here.",
-    "zh": "嘿，眼睛看这儿（对方盯着别处时的口语提醒）",
-    "scene": "有人视线飘走，你指指自己的脸，轻松提醒",
-    "src": "@Muse 点赞",
-    "url": "https://x.com/Muse/status/2126699149898969362"
+    "text": "That was next level!",
+    "zh": "太牛了（超越以往的水平）！",
+    "scene": "next level = 上了一个档次；夸张/惊艳",
+    "src": "@chrishemsworth 点赞",
+    "url": "https://x.com/chrishemsworth/status/2131440296999141768",
+    "image": "https://pbs.twimg.com/media/HZRlomWWEAAue7_?format=jpg&name=medium"
    },
    {
-    "text": "Time to announce the collab apparel!!",
-    "zh": "是时候公布联名服饰啦！！（官宣新品的口语开场）",
-    "scene": "品牌/博主发新品前的预告句，announce 同款场景",
-    "src": "@yuuki_yuduru 点赞",
-    "url": "https://x.com/yuuki_yuduru/status/2127074563787997449",
-    "image": "https://pbs.twimg.com/media/HYThWSOaoAAIC_N?format=jpg&name=medium"
+    "text": "Just look at this, I'm genuinely speechless.",
+    "zh": "你看看这个，我真的无语了（惊到说不出话）。",
+    "scene": "被惊艳到失语；genuinely=真心地",
+    "src": "@randallsimx 点赞",
+    "url": "https://x.com/randallsimx/status/2131852446620139771"
    },
    {
-    "text": "I'm losing my mind",
-    "zh": "我要疯了（被可爱/气到抓狂都能用）",
-    "scene": "看到太可爱的东西捂脸尖叫，美剧里闺蜜聊天常说",
-    "src": "@kimokimokimo00 收藏",
-    "url": "https://x.com/kimokimokimo00/status/2126964398379958499"
+    "text": "I will be back.",
+    "zh": "我会回来的。（《终结者》名句）",
+    "scene": "离别时的豪言；美剧电影常用",
+    "src": "@Jamiebower 点赞",
+    "url": "https://x.com/Jamiebower/status/2132048084268171449",
+    "image": "https://pbs.twimg.com/media/HZaOarSasAA-yT-?format=jpg&name=medium"
    },
    {
-    "text": "If it fits, I sits",
-    "zh": "能塞进去，我就坐（猫的口头禅，俏皮梗）",
-    "scene": "猫看到盒子就钻，美剧里形容“见缝就钻”的玩笑",
-    "src": "@IndieGameJoe 点赞/收藏",
-    "url": "https://x.com/IndieGameJoe/status/2127513108004388890"
+    "text": "We don't hurt them. We pet them!",
+    "zh": "我们不伤害它们，我们摸摸它们！",
+    "scene": "开发者拒绝砍猫功能；表明立场的口语",
+    "src": "@denfaminicogame 点赞",
+    "url": "https://x.com/denfaminicogame/status/2135926602773258268"
    },
    {
-    "text": "you play at your own pace",
-    "zh": "你按自己的节奏玩",
-    "scene": "客服/教练常说：不赶时间，按你的节奏来",
-    "src": "@IndieGameJoe 点赞/收藏",
-    "url": "https://x.com/IndieGameJoe/status/2127513108004388890"
+    "text": "keep exploring. keep designing. or AI will replace you sooner than you think",
+    "zh": "保持探索，保持设计，否则 AI 会比你想的更快取代你",
+    "scene": "警告式励志句；or 引出后果",
+    "src": "@dom_strykowski 收藏",
+    "url": "https://x.com/dom_strykowski/status/2134741726472323551"
    },
    {
-    "text": "I can't help seeing it as something else.",
-    "zh": "我忍不住把它看成别的东西。",
-    "scene": "控制不住地联想：can't help + doing",
-    "src": "@c_poring 点赞",
-    "url": "https://x.com/c_poring/status/2127935000641438019",
-    "image": "https://pbs.twimg.com/media/HYfxmiIbAAAT0gH?format=jpg&name=medium"
+    "text": "Enjoy the last sips of 2026!",
+    "zh": "好好享受 2026 的最后几口吧！",
+    "scene": "年末祝福句；enjoy + the last sips 把时间比作一杯饮料",
+    "src": "@adcock_brett 点赞",
+    "url": "https://x.com/adcock_brett/status/2136903606473572729",
+    "image": "https://pbs.twimg.com/media/HafKjfWaUAAM18I?format=jpg&name=medium"
    },
    {
-    "text": "Look at this.",
-    "zh": "快看这个。",
-    "scene": "想让朋友看手机或屏幕时的万能开场",
-    "src": "@DBug0o 点赞",
-    "url": "https://x.com/DBug0o/status/2127831254749859995"
+    "text": "My job is to find the needles in the haystack.",
+    "zh": "我的工作就是在草堆里找针。",
+    "scene": "比喻在大量信息里找关键点；find a needle in a haystack",
+    "src": "@thsottiaux 点赞",
+    "url": "https://x.com/thsottiaux/status/2136896907243102428"
    },
    {
-    "text": "This one's for you.",
-    "zh": "这个是送给你的（献给你的）。",
-    "scene": "发布新东西、送礼、点歌时的高频口语：this one's for you，用于把成果/礼物献给某人。",
-    "src": "@hark_labs 点赞",
-    "url": "https://x.com/hark_labs/status/2128537697107202323"
+    "text": "This chase in Reanimal still gives me nightmares.",
+    "zh": "这段追逐戏到现在还让我做噩梦。",
+    "scene": "形容恐怖/惊悚场景 still gives me nightmares",
+    "src": "@VideoArtGame 点赞/收藏",
+    "url": "https://x.com/VideoArtGame/status/2137217693518553333"
    },
    {
-    "text": "It's strange, but pretty cool, isn't it?",
-    "zh": "有点怪，但挺酷的，对吧？",
-    "scene": "评价新奇事物的高频口语，句尾 isn't it 求认同。",
-    "src": "@denchan_BSpro 收藏",
-    "url": "https://x.com/denchan_BSpro/status/2128611485291311344"
+    "text": "Chemistry among the main characters is what keeps the audiences engaged.",
+    "zh": "主角之间的化学反应让观众一直投入。",
+    "scene": "评论剧集/电影 what keeps ... engaged",
+    "src": "@suji_pop 点赞",
+    "url": "https://x.com/suji_pop/status/2137503999196836287"
    },
    {
-    "text": "Oh, looks like it's been lifted!!",
-    "zh": "哦，看起来被解除/拿起来了！",
-    "scene": "lift 在口语里可指解除（限制）或拿走；looks like 引出观察判断。",
-    "src": "@sumire_hanamura 收藏",
-    "url": "https://x.com/sumire_hanamura/status/2128364398997872754",
-    "image": "https://pbs.twimg.com/media/HYl4I6sasAAOImt?format=jpg&name=medium"
+    "text": "It's really annoying having a teammate just stand there watching.",
+    "zh": "队友就站在那儿看着真的很烦。",
+    "scene": "吐槽 It's really annoying having...",
+    "src": "@Lovemandoo 收藏",
+    "url": "https://x.com/Lovemandoo/status/2137724218452369862"
    }
   ],
   "link": {
@@ -766,7 +886,345 @@
      2,
      "laɪ kɪts"
     ]
-   ]
+   ],
+   "That's not a launch cadence — that's a different kind of company.": [
+    [
+     1,
+     "nɑɾ ə"
+    ],
+    [
+     6,
+     "ðæts ə"
+    ],
+    [
+     9,
+     "kaɪnd əv"
+    ]
+   ],
+   "How do I simplify a complex workflow so users don't get lost?": [
+    [
+     1,
+     "du waɪ"
+    ],
+    [
+     3,
+     "ˈsɪmpləfaɪ jə"
+    ]
+   ],
+   "Everyone should have at least a few penchants.": [
+    [
+     1,
+     "ʃʊd əv"
+    ],
+    [
+     2,
+     "hæv æt"
+    ],
+    [
+     4,
+     "list ə"
+    ]
+   ],
+   "You play at your own pace.": [
+    [
+     1,
+     "pleɪ jət"
+    ],
+    [
+     2,
+     "ə tʃɚ"
+    ],
+    [
+     3,
+     "jɚ roʊn"
+    ]
+   ],
+   "it's beautiful to see so many people coming together to support his loved ones.": [
+    [
+     10,
+     "səˈpɔɹ ɾɪz"
+    ]
+   ],
+   "Heaviest door on campus, autonomous": [
+    [
+     1,
+     "dɔ ɹɑn"
+    ]
+   ],
+   "Today we're introducing Juice-1, the first design taste model.": [
+    [
+     1,
+     "wɪ ɹɪntrəˈdusɪŋ"
+    ]
+   ],
+   "I still have a soft spot for this one.": [
+    [
+     2,
+     "hæ və"
+    ]
+   ],
+   "No amount of money can bring him back.": [
+    [
+     0,
+     "noʊ wəmaʊnt"
+    ],
+    [
+     1,
+     "əmaʊ ɾəv"
+    ],
+    [
+     5,
+     "brɪŋɪm"
+    ]
+   ],
+   "I wasn't happy with the last 2 so I remade them.": [
+    [
+     3,
+     "wɪðə"
+    ],
+    [
+     5,
+     "læs tu"
+    ],
+    [
+     7,
+     "soʊ waɪ"
+    ]
+   ],
+   "I appreciate your efforts (and those of your colleagues) to put strong guardrails on AI": [
+    [
+     5,
+     "ðoʊz əv"
+    ],
+    [
+     12,
+     "ˈɡɑrdreɪlz ɑn"
+    ],
+    [
+     13,
+     "ɑn eɪˈaɪ"
+    ]
+   ],
+   "Certainly it is not correct about what Anthropic will do in the future": [
+    [
+     1,
+     "ɪɾ ɪz"
+    ],
+    [
+     4,
+     "kəˈrɛk təˈbaʊt"
+    ],
+    [
+     6,
+     "wʌɾ ænˈθrɑpɪk"
+    ]
+   ],
+   "experimenting with transitions": [],
+   "I swear to God, this is the best thing I've ever seen.": [
+    [
+     4,
+     "ðɪs ɪz"
+    ],
+    [
+     8,
+     "θɪŋ aɪv"
+    ],
+    [
+     9,
+     "aɪv ˈɛvɚ"
+    ]
+   ],
+   "Your upbringing is not a license to terrorize innocent people.": [
+    [
+     1,
+     "ˈʌpˌbrɪŋɪ ŋɪz"
+    ],
+    [
+     3,
+     "nɑ ɾə"
+    ],
+    [
+     7,
+     "ˈtɛɹəˌɹaɪ zɪnəsənt"
+    ]
+   ],
+   "Keep your damn hands to yourself.": [],
+   "Got him!": [
+    [
+     0,
+     "ɡɑ ɾəm"
+    ]
+   ],
+   "An agent reading and take notes": [
+    [
+     0,
+     "ən ˈeɪdʒənt"
+    ],
+    [
+     2,
+     "ˈriːdɪŋ ən"
+    ]
+   ],
+   "Hitting peak performance at Figure and Hark": [
+    [
+     2,
+     "pɚˈfɔɹməns ət"
+    ],
+    [
+     4,
+     "ˈfɪɡjɚ ən"
+    ]
+   ],
+   "I'm kind of shocked that this prompt worked.": [
+    [
+     1,
+     "kaɪnd əv"
+    ]
+   ],
+   "We saved $4,722 on animations on this episode with one trick.": [
+    [
+     3,
+     "ɑ nænəˈmeɪʃənz"
+    ],
+    [
+     4,
+     "ˌænəˈmeɪʃən zɑn"
+    ],
+    [
+     6,
+     "ðɪ səˈpɪsoʊd"
+    ]
+   ],
+   "We render every scene with NO characters, then let Seedance add the actors.": [
+    [
+     9,
+     "ˈsiːdæn sæd"
+    ]
+   ],
+   "Ladies and gentlemen, it’s here: I’m proud to announce that 'Nexus' will be my upcoming hybrid feature film.": [
+    [
+     0,
+     "ˈleɪdi zən"
+    ],
+    [
+     2,
+     "ˈdʒɛntəlmə nɪts"
+    ],
+    [
+     7,
+     "tə naʊns"
+    ]
+   ],
+   "Looks like it's been a busy year for me lol": [
+    [
+     1,
+     "laɪ kɪts"
+    ],
+    [
+     3,
+     "bɪ nə"
+    ]
+   ],
+   "an absolutely electric atmosphere": [
+    [
+     0,
+     "ə næbsəˈlutli"
+    ],
+    [
+     2,
+     "ɪˌlɛktrɪ kætməsˌfɪr"
+    ]
+   ],
+   "The energy, enthusiasm and love were unbelievable.": [
+    [
+     0,
+     "ði jɛnɚdʒi"
+    ],
+    [
+     2,
+     "ɪnˈθuziˌæzə mən"
+    ],
+    [
+     5,
+     "wɚ ɹʌnbəˈlivəbəl"
+    ]
+   ],
+   "You don't even need to know Blender.": [
+    [
+     1,
+     "doʊn ˈivən"
+    ],
+    [
+     3,
+     "ni tə"
+    ]
+   ],
+   "...and now they refuse to refund my subscription!": [],
+   "...ask it to find and fix security vulnerabilities in my OWN codebase": [
+    [
+     0,
+     "æ skɪt"
+    ],
+    [
+     3,
+     "faɪn dən"
+    ],
+    [
+     7,
+     "ˌvʌlnərəˈbɪləti zɪn"
+    ]
+   ],
+   "Jim Carrey created these incredible paintings while battling depression.": [
+    [
+     3,
+     "ði zɪnˈkrɛdəbəl"
+    ]
+   ],
+   "That was next level!": [
+    [
+     2,
+     "nɛks ˈlɛvəl"
+    ]
+   ],
+   "Components that push perspective when you use them": [],
+   "Anatomy adapted from @azakhary 's Humanoit demo (BodyParts3D).": [
+    [
+     0,
+     "əˈnætəmi jəˈdæptɪd"
+    ]
+   ],
+   "keep exploring. keep designing. or AI will replace you sooner than you think": [
+    [
+     0,
+     "ki pɪkˈsplɔrɪŋ"
+    ],
+    [
+     3,
+     "dɪˈzaɪnɪ ŋɔr"
+    ],
+    [
+     4,
+     "ɔ reɪˈaɪ"
+    ]
+   ],
+   "Just look at this, I'm genuinely speechless.": [
+    [
+     1,
+     "lʊ kət"
+    ]
+   ],
+   "All paid usage limits have been doubled through Jan 1 at no cost.": [
+    [
+     3,
+     "ˈlɪməts əv"
+    ],
+    [
+     9,
+     "wʌn æt"
+    ]
+   ],
+   "I will be back.": [],
+   "We don't hurt them. We pet them!": []
   }
  }
 }

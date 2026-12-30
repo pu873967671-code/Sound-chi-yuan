@@ -32,4 +32,4 @@ return new Response(b.slice(s,e+1),{status:206,headers:{...h,'content-range':`by
 return new Response(b,{headers:h});}};""")
 PY
 ls -la /tmp/_worker.js | awk '{print "worker bytes",$5}'
-curl -s -X POST https://api.cloudflare.com/client/v4/accounts/37c61fb2c1fef5006b79f558a8a938dc/pages/projects/ciyuan-graph/deployments -F 'manifest={}' -F branch=main -F "_worker.js=@/tmp/_worker.js;type=application/javascript+module" | python3 -c "import sys,json;d=json.load(sys.stdin);print(d['success'],d['errors'])"
+curl -s -X POST ${CLOUDFLARE_API_TOKEN:+-H "Authorization: Bearer $CLOUDFLARE_API_TOKEN"} https://api.cloudflare.com/client/v4/accounts/37c61fb2c1fef5006b79f558a8a938dc/pages/projects/ciyuan-graph/deployments -F 'manifest={}' -F branch=main -F "_worker.js=@/tmp/_worker.js;type=application/javascript+module" | python3 -c "import sys,json;d=json.load(sys.stdin);print(d['success'],d['errors'])"
